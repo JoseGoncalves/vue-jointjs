@@ -15,8 +15,13 @@
     "clean": "rimraf dist node_modules"
   },
   "dependencies": {
+    "@tweenjs/tween.js": "^25.0.0",
+    "3d-force-graph": "^1.73.3",
     "jointjs": "^3.7.7",
-    "vue": "^3.3.13"
+    "three": "^0.168.0",
+    "three-spritetext": "^1.8.2",
+    "vue": "^3.5.7",
+    "vue-router": "^4.4.5"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.0",

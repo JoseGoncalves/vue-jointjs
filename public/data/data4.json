@@ -1,0 +1,5271 @@
+{
+  "group_name": "经营策略_业务模型",
+  "entities": [
+    {
+      "id": "公司",
+      "name": "公司",
+      "type": "entity",
+      "group": "经营策略_业务模型",
+      "attributes": []
+    },
+    {
+      "id": "业务领域",
+      "name": "业务领域",
+      "type": "entity",
+      "group": "2",
+      "attributes": [
+        {
+          "name": "业务领域名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务组件",
+      "name": "业务组件",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "组件名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "竞争能力水平",
+          "identifier": false,
+          "domainName": "DT_Position",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "对财务影响",
+          "identifier": false,
+          "domainName": "DT_Financial",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "敏捷性要求",
+          "identifier": false,
+          "domainName": "DT_Agility",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "活动",
+      "name": "活动",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "活动名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "任务",
+      "name": "任务",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "任务名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "准入标准",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "准出标准",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "获取方式",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "初始量",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "增长率",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "任务成本",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "任务类型",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "活动_任务",
+      "name": "活动_任务",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "序号",
+          "identifier": true,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "关键绩效指标",
+      "name": "关键绩效指标",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "关键绩效名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "单元",
+          "identifier": false,
+          "domainName": "DT_Unit",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "值",
+          "identifier": false,
+          "domainName": "DT_Value",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "绩效指标",
+      "name": "绩效指标",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "绩效指标名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "测量单位",
+          "identifier": false,
+          "domainName": "DT_MeasurementUnit",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "业务规则",
+          "identifier": false,
+          "domainName": "DT_Description",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "事件",
+      "name": "事件",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "类型",
+          "identifier": true,
+          "domainName": "DT_EventType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "事件名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "触发",
+      "name": "触发",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "触发器名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "触发类型",
+          "identifier": false,
+          "domainName": "DT_TriggerType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "频率",
+          "identifier": false,
+          "domainName": "DT_Frequency",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "说明",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "步骤",
+      "name": "步骤",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "序号",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "步骤名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "业务规则",
+          "identifier": false,
+          "domainName": "DT_BusinessRule",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "文件",
+      "name": "文件",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "文件类型名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "文件",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "图片",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "政策",
+      "name": "政策",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "政策名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "政策类型",
+          "identifier": false,
+          "domainName": "DT_PolicyType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "监管规则",
+      "name": "监管规则",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "规则名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "驱动力",
+          "identifier": false,
+          "domainName": "DT_InitiatedAuthority",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "合规状态",
+          "identifier": false,
+          "domainName": "DT_LevelOfCompliance",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "会计账户",
+      "name": "会计账户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "账户类型",
+          "identifier": true,
+          "domainName": "DT_AccountType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "账户名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "成本",
+      "name": "成本",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "成本名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "单位",
+          "identifier": false,
+          "domainName": "DT_Unit",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "货币",
+          "identifier": false,
+          "domainName": "DT_Currency",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "度量",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "风险指标",
+      "name": "风险指标",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "角色",
+      "name": "角色",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "角色名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "技能要求",
+          "identifier": false,
+          "domainName": "DT_RequiredSkill",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "报表",
+      "name": "报表",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "报表名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "提交组织",
+          "identifier": false,
+          "domainName": "DT_BeSubmittedAuthority",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "周期",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "文件",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "图片",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "URL",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "Template",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务对象",
+      "name": "业务对象",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务对象名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "实体",
+      "name": "实体",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "实体名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "实体定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "实例数",
+          "identifier": false,
+          "domainName": "DT_Population",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "属性",
+      "name": "属性",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "属性名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "种类",
+          "identifier": false,
+          "domainName": "DT_DataType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "是标识符",
+          "identifier": false,
+          "domainName": "DT_Length",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "业务规则",
+          "identifier": false,
+          "domainName": "DT_BusinessRule",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "基数下限",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "基数上限",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "域",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "isTacit",
+          "identifier": false,
+          "domainName": "DT_YESYNO",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "合作伙伴",
+      "name": "合作伙伴",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "合作伙伴名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "沟通方式",
+          "identifier": false,
+          "domainName": "DT_Communication",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "影像",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "合作伙伴_事件",
+      "name": "合作伙伴_事件",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "任务_角色",
+      "name": "任务_角色",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "任务_绩效指标",
+      "name": "任务_绩效指标",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "任务_风险指标",
+      "name": "任务_风险指标",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_会计账户",
+      "name": "步骤_会计账户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "生效日期",
+          "identifier": true,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "证明",
+      "name": "证明",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "证明名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "文件",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "图片",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "活动_关键绩效指标",
+      "name": "活动_关键绩效指标",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "监管机构",
+      "name": "监管机构",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "监管机构名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "监管机构_法规",
+      "name": "监管机构_法规",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "业务领域_产品",
+      "name": "业务领域_产品",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "生效日期",
+          "identifier": true,
+          "domainName": "DT_Effective",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务流程创新",
+      "name": "业务流程创新",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务流程创新名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "提交日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "状态",
+          "identifier": false,
+          "domainName": "DT_LifeCycle",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "状态更改日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "存在问题",
+          "identifier": false,
+          "domainName": "DT_Description",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "流程要求",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "信息需求",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "实施要求",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "需求类型",
+          "identifier": false,
+          "domainName": "DT_RequirementType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "文件",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务需求_实体",
+      "name": "业务需求_实体",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_实体",
+      "name": "步骤_实体",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "实体目的",
+          "identifier": true,
+          "domainName": "DT_EntityUsage",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "实体_实体关系",
+      "name": "实体_实体关系",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "关系类型",
+          "identifier": true,
+          "domainName": "DT_RelationshipType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "关系名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "开始关系名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "结束关系名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "开始上基数",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "开始较低的基数",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "结束上基数",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "结束较低的基数",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "LinkType",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "创新项目",
+      "name": "创新项目",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "项目_活动",
+      "name": "项目_活动",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "发布日期",
+          "identifier": true,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "结束日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "项目_活动_任务",
+      "name": "项目_活动_任务",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "任务标准",
+      "name": "任务标准",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "参考类型",
+          "identifier": true,
+          "domainName": "DT_TaskCriteriaType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "标准名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "项目_任务_基准",
+      "name": "项目_任务_基准",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "是否合格",
+          "identifier": false,
+          "domainName": "DT_Boolean",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "基于证据的任务",
+      "name": "基于证据的任务",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "证据类型",
+          "identifier": true,
+          "domainName": "DT_DocumentType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "证据名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "文件",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "能力主题",
+      "name": "能力主题",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "流程能力",
+      "name": "流程能力",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "能力名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "规模",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "能力提升问题",
+      "name": "能力提升问题",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "名称问题",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "问题说明",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "问题根源",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "联系人",
+          "identifier": false,
+          "domainName": "DT_Employee",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "技能组件问题解决方案",
+      "name": "技能组件问题解决方案",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "解决方案类型",
+          "identifier": true,
+          "domainName": "DT_SolutionType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "解决方案名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "说明",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "模型应用日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "建模者",
+          "identifier": false,
+          "domainName": "DT_Employee",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "事件_活动",
+      "name": "事件_活动",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "序号",
+          "identifier": true,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "会计准则",
+      "name": "会计准则",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "会计准则名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "生效日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "失效日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "步骤_变量",
+      "name": "步骤_变量",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "属性",
+          "identifier": true,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "0",
+          "tacit": false
+        },
+        {
+          "name": "变量类型",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "估值",
+      "name": "估值",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "估值名称",
+          "identifier": true,
+          "domainName": "내용30",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "估价类型",
+          "identifier": false,
+          "domainName": "DT_ValuationType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "公式类型",
+          "identifier": false,
+          "domainName": "DT_FormulaType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "最大比分",
+          "identifier": false,
+          "domainName": "DT_Dimension",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "计算规则",
+          "identifier": false,
+          "domainName": "DT_CalculationRule",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "价值单元",
+          "identifier": false,
+          "domainName": "DT_ValueUnit",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "图像",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "种类",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "商业合作伙伴",
+      "name": "商业合作伙伴",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "销售",
+          "identifier": true,
+          "domainName": "내용100",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "经销商",
+          "identifier": false,
+          "domainName": "내용200",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "货币",
+          "identifier": false,
+          "domainName": "통화일련번호구분코드",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "销售金额",
+          "identifier": false,
+          "domainName": "가격15.4",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "利润",
+          "identifier": false,
+          "domainName": "가격15.4",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "竞争者",
+          "identifier": false,
+          "domainName": "내용200",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "财务报告",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "创新项目_产品概念",
+      "name": "创新项目_产品概念",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "技能",
+      "name": "技能",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "技能名称",
+          "identifier": true,
+          "domainName": "내용100",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "应用组件微服务",
+      "name": "应用组件微服务",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤能力使能者",
+      "name": "步骤能力使能者",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "能力使能者类型",
+          "identifier": true,
+          "domainName": "내용10",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "能力使能者名称",
+          "identifier": true,
+          "domainName": "내용100",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "描述",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "补充材料",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "服务",
+      "name": "服务",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "服务名称",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "连接",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务能力",
+      "name": "业务能力",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务能力名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "序列",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "当前成熟度",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目标成熟度",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "价值链",
+      "name": "价值链",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "战略能力_活动",
+      "name": "战略能力_活动",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "用户组",
+      "name": "用户组",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "用户组名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "类型",
+          "identifier": false,
+          "domainName": "DT_USERGROUPTYPE",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "GroupProfile",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "用户",
+      "name": "用户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "用户名",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "密码",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": true
+        },
+        {
+          "name": "姓名",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "归属部门",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "电子邮件",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "电话",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "UserProfile",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "上次更改日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "照片",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "资源",
+      "name": "资源",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "Access",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "用户组_资源",
+      "name": "用户组_资源",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "搜索权限",
+      "name": "搜索权限",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "搜索类型",
+          "identifier": true,
+          "domainName": "DT_访问级别",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "约束",
+      "name": "约束",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "目标名称",
+          "identifier": true,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "药品种类",
+          "identifier": false,
+          "domainName": "DT_约束类型",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "项目_业务需求",
+      "name": "项目_业务需求",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "技术分类",
+      "name": "技术分类",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "技术分类名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "影像",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "技术分组",
+      "name": "技术分组",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "技术分组名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "主要利用",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "技术",
+      "name": "技术",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "技术名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "主要特点",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "审查结果",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "步骤_技术",
+      "name": "步骤_技术",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "报表_分析提问",
+      "name": "报表_分析提问",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "衍生数据_实体",
+      "name": "衍生数据_实体",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "技法",
+      "name": "技法",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "技法名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "指南",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "所需资料",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "输出",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "客户旅程",
+      "name": "客户旅程",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "客户旅程类型",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "步骤_证明",
+      "name": "步骤_证明",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_报表",
+      "name": "步骤_报表",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_监管规则",
+      "name": "步骤_监管规则",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_文件",
+      "name": "步骤_文件",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_政策",
+      "name": "步骤_政策",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_技法",
+      "name": "步骤_技法",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "业务需求改变历史",
+      "name": "业务需求改变历史",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "状态",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "状态更改日期",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "状态更改说明",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "价值流",
+      "name": "价值流",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "价值流名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "序号",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务能力成熟度",
+      "name": "业务能力成熟度",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "能力成熟度名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "成熟度",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "成熟度说明",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务能力问题",
+      "name": "业务能力问题",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务能力问题名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "问题说明",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "原因说明",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "非功能性需求",
+      "name": "非功能性需求",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "非功能性需求名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "状态",
+          "identifier": false,
+          "domainName": "DT_LifeCycle",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "最后更新日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "存在问题",
+          "identifier": false,
+          "domainName": "DT_YESNO",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "说明",
+          "identifier": false,
+          "domainName": "DT_HTML",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "流程要求",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "信息需求",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "实施要求",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "需求类型",
+          "identifier": false,
+          "domainName": "DT_RequirementType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "非功能性领域",
+      "name": "非功能性领域",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "非功能性领域名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "合作伙伴分类",
+      "name": "合作伙伴分类",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "伙伴分类名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务能力_活动",
+      "name": "业务能力_活动",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_信息服务",
+      "name": "步骤_信息服务",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "业务逻辑",
+      "name": "业务逻辑",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务逻辑名称",
+          "identifier": true,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务决策",
+      "name": "业务决策",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务决策名称",
+          "identifier": true,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务决策_业务逻辑",
+      "name": "业务决策_业务逻辑",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "业务分类",
+      "name": "业务分类",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务分类名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "工具",
+      "name": "工具",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "工具名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "步骤_工具",
+      "name": "步骤_工具",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "用户视图场景",
+      "name": "用户视图场景",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "场景名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务流程创新_经营年度",
+      "name": "业务流程创新_经营年度",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "经营年度",
+      "name": "经营年度",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_产品",
+      "name": "步骤_产品",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "产品",
+      "name": "产品",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "业务分组",
+      "name": "业务分组",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务分组名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务条目",
+      "name": "业务条目",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务条目名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "渠道",
+      "name": "渠道",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "活动_渠道",
+      "name": "活动_渠道",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "衍生数据",
+      "name": "衍生数据",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "衍生数据名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "衍生规则",
+          "identifier": false,
+          "domainName": "DT_Description",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "数据操作语言",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "源实体",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务质疑",
+      "name": "业务质疑",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务质疑名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "分析提问_衍生数据",
+      "name": "分析提问_衍生数据",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "业务决策",
+      "name": "业务决策",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "衍生数据_业务决策",
+      "name": "衍生数据_业务决策",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "衍生数据_技法",
+      "name": "衍生数据_技法",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_业务决策",
+      "name": "步骤_业务决策",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "会计账户_会计账户",
+      "name": "会计账户_会计账户",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "会计账户_产品",
+      "name": "会计账户_产品",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "产品",
+      "name": "产品",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "知识模型",
+      "name": "知识模型",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "知识模型名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务逻辑_知识模型",
+      "name": "业务逻辑_知识模型",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "业务逻辑_技法",
+      "name": "业务逻辑_技法",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "战略能力",
+      "name": "战略能力",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "客户目标实现场景",
+      "name": "客户目标实现场景",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_技能",
+      "name": "步骤_技能",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "步骤_合作伙伴",
+      "name": "步骤_合作伙伴",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "业务分类类型",
+      "name": "业务分类类型",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "业务分类类型名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "序列",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "业务决策_属性",
+      "name": "业务决策_属性",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "技术文件",
+      "name": "技术文件",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "技术文件名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "说明",
+          "identifier": false,
+          "domainName": "DT_Description",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "文件",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "组织机构",
+      "name": "组织机构",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "组织机构_用户",
+      "name": "组织机构_用户",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "职业",
+      "name": "职业",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "职业名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "职业分类",
+      "name": "职业分类",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "职业名称",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "目的",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "定义",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "范围",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "用户_职业",
+      "name": "用户_职业",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "职业_角色",
+      "name": "职业_角色",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "绩效指标_数据实体",
+      "name": "绩效指标_数据实体",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "数据实体",
+      "name": "数据实体",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "应用组件",
+      "name": "应用组件",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "应用组件_绩效指标",
+      "name": "应用组件_绩效指标",
+      "type": "entity",
+      "attributes": []
+    }
+  ],
+  "relationships": [
+    {
+      "source": "业务领域",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务组件",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "监管机构",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务对象",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "会计准则",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务领域_产品",
+      "target": "业务领域",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "活动_任务",
+      "target": "活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "活动_关键绩效指标",
+      "target": "活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "流程能力",
+      "target": "活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "事件_活动",
+      "target": "活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "活动_任务",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "成本",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "任务_角色",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "任务_绩效指标",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "任务_风险指标",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "项目_活动_任务",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "任务标准",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "活动_关键绩效指标",
+      "target": "关键绩效指标",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "任务_绩效指标",
+      "target": "绩效指标",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "合作伙伴_事件",
+      "target": "事件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "事件_活动",
+      "target": "事件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_实体",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "监管机构_法规",
+      "target": "监管规则",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_会计账户",
+      "target": "会计账户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "任务_风险指标",
+      "target": "风险指标",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "任务_角色",
+      "target": "角色",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "实体",
+      "target": "业务对象",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "属性",
+      "target": "实体",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_实体",
+      "target": "实体",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务需求_实体",
+      "target": "实体",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "实体_实体关系",
+      "target": "实体",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "实体_实体关系",
+      "target": "实体",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "合作伙伴_事件",
+      "target": "合作伙伴",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "监管机构_法规",
+      "target": "监管机构",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务需求_实体",
+      "target": "业务流程创新",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "技能组件问题解决方案",
+      "target": "业务流程创新",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "项目_活动",
+      "target": "创新项目",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "项目_活动_任务",
+      "target": "项目_活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "项目_任务_基准",
+      "target": "项目_活动_任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "基于证据的任务",
+      "target": "项目_任务_基准",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "技能组件问题解决方案",
+      "target": "能力提升问题",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "会计账户",
+      "target": "会计准则",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_变量",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_变量",
+      "target": "实体",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "商业合作伙伴",
+      "target": "合作伙伴",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "创新项目_产品概念",
+      "target": "创新项目",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "任务",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "服务",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务能力",
+      "target": "业务领域",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务领域",
+      "target": "价值链",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "战略能力_活动",
+      "target": "活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "用户组",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "用户",
+      "target": "用户组",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "用户组_资源",
+      "target": "用户组",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "用户组_资源",
+      "target": "资源",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "搜索权限",
+      "target": "用户组_资源",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "约束",
+      "target": "搜索权限",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "项目_业务需求",
+      "target": "创新项目",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "项目_业务需求",
+      "target": "业务流程创新",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "技术分组",
+      "target": "技术分类",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "技术",
+      "target": "技术分组",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_技术",
+      "target": "技术",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "报表_分析提问",
+      "target": "报表",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "衍生数据_实体",
+      "target": "实体",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "技术分类",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "事件",
+      "target": "业务领域",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "客户旅程",
+      "target": "事件_活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "证明",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_证明",
+      "target": "证明",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "角色",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "报表",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_报表",
+      "target": "报表",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "监管规则",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_监管规则",
+      "target": "监管规则",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "文件",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_文件",
+      "target": "文件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "政策",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_政策",
+      "target": "政策",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "技法",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_技法",
+      "target": "技法",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "触发",
+      "target": "事件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务需求改变历史",
+      "target": "业务流程创新",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "价值流",
+      "target": "业务领域",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "活动",
+      "target": "价值流",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务能力成熟度",
+      "target": "业务能力",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "非功能性需求",
+      "target": "非功能性领域",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "非功能性需求",
+      "target": "任务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "非功能性领域",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "合作伙伴分类",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "合作伙伴",
+      "target": "合作伙伴分类",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务能力问题",
+      "target": "业务能力",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务能力_活动",
+      "target": "活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务能力_活动",
+      "target": "业务能力",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_信息服务",
+      "target": "应用组件微服务",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务逻辑",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务决策",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务决策_业务逻辑",
+      "target": "业务决策",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务决策_业务逻辑",
+      "target": "业务逻辑",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_政策",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_监管规则",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_技法",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_报表",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_文件",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_证明",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_信息服务",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_会计账户",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_技术",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_工具",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_工具",
+      "target": "工具",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "项目_任务_基准",
+      "target": "任务标准",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "工具",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务流程创新_经营年度",
+      "target": "业务领域",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务流程创新",
+      "target": "业务流程创新_经营年度",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "项目_活动",
+      "target": "活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_产品",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_产品",
+      "target": "产品",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务条目",
+      "target": "业务分组",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "活动_渠道",
+      "target": "活动",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "活动_渠道",
+      "target": "渠道",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "用户视图场景",
+      "target": "活动_渠道",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务质疑",
+      "target": "业务对象",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "分析提问_衍生数据",
+      "target": "业务质疑",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "分析提问_衍生数据",
+      "target": "衍生数据",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务领域_产品",
+      "target": "产品",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "衍生数据_实体",
+      "target": "衍生数据",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "衍生数据_业务决策",
+      "target": "业务决策",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "衍生数据_业务决策",
+      "target": "衍生数据",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "报表_分析提问",
+      "target": "业务质疑",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "衍生数据_技法",
+      "target": "衍生数据",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "衍生数据_技法",
+      "target": "技法",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "衍生数据",
+      "target": "报表",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_业务决策",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_业务决策",
+      "target": "业务决策",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "会计账户_会计账户",
+      "target": "会计账户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "会计账户_会计账户",
+      "target": "会计账户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "会计账户_产品",
+      "target": "会计账户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "会计账户_产品",
+      "target": "产品",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "知识模型",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务逻辑_知识模型",
+      "target": "业务逻辑",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务逻辑_知识模型",
+      "target": "知识模型",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务逻辑_技法",
+      "target": "业务逻辑",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务逻辑_技法",
+      "target": "技法",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "战略能力_活动",
+      "target": "战略能力",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务流程创新_经营年度",
+      "target": "经营年度",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "能力提升问题",
+      "target": "流程能力",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "技能",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_技能",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_技能",
+      "target": "技能",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_合作伙伴",
+      "target": "步骤",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "步骤_合作伙伴",
+      "target": "合作伙伴",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务分类",
+      "target": "公司",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务分类类型",
+      "target": "业务分类",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务分组",
+      "target": "业务分类类型",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务决策_属性",
+      "target": "属性",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "业务决策_属性",
+      "target": "业务决策",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "技术文件",
+      "target": "技术",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "组织机构_用户",
+      "target": "组织机构",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "组织机构_用户",
+      "target": "用户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "职业",
+      "target": "职业分类",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "用户_职业",
+      "target": "用户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "用户_职业",
+      "target": "职业",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "职业_角色",
+      "target": "角色",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "职业_角色",
+      "target": "职业",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "绩效指标",
+      "target": "业务组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "绩效指标_数据实体",
+      "target": "绩效指标",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "绩效指标_数据实体",
+      "target": "数据实体",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "应用组件_绩效指标",
+      "target": "绩效指标",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "应用组件_绩效指标",
+      "target": "应用组件",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    }
+  ]
+}

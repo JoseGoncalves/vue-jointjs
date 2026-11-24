@@ -1,0 +1,5269 @@
+{
+  "group_name": "\u7ecf\u8425\u7b56\u7565_\u4e1a\u52a1\u6a21\u578b",
+  "entities": [
+    {
+      "id": "\u516c\u53f8",
+      "name": "\u516c\u53f8",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4e1a\u52a1\u9886\u57df",
+      "name": "\u4e1a\u52a1\u9886\u57df",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u9886\u57df\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "name": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u7ec4\u4ef6\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7ade\u4e89\u80fd\u529b\u6c34\u5e73",
+          "identifier": false,
+          "domainName": "DT_Position",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5bf9\u8d22\u52a1\u5f71\u54cd",
+          "identifier": false,
+          "domainName": "DT_Financial",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u654f\u6377\u6027\u8981\u6c42",
+          "identifier": false,
+          "domainName": "DT_Agility",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6d3b\u52a8",
+      "name": "\u6d3b\u52a8",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u6d3b\u52a8\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4efb\u52a1",
+      "name": "\u4efb\u52a1",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4efb\u52a1\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u51c6\u5165\u6807\u51c6",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u51c6\u51fa\u6807\u51c6",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u83b7\u53d6\u65b9\u5f0f",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u521d\u59cb\u91cf",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u589e\u957f\u7387",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4efb\u52a1\u6210\u672c",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4efb\u52a1\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6d3b\u52a8_\u4efb\u52a1",
+      "name": "\u6d3b\u52a8_\u4efb\u52a1",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5e8f\u53f7",
+          "identifier": true,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5173\u952e\u7ee9\u6548\u6307\u6807",
+      "name": "\u5173\u952e\u7ee9\u6548\u6307\u6807",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5173\u952e\u7ee9\u6548\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5355\u5143",
+          "identifier": false,
+          "domainName": "DT_Unit",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u503c",
+          "identifier": false,
+          "domainName": "DT_Value",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u7ee9\u6548\u6307\u6807",
+      "name": "\u7ee9\u6548\u6307\u6807",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u7ee9\u6548\u6307\u6807\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6d4b\u91cf\u5355\u4f4d",
+          "identifier": false,
+          "domainName": "DT_MeasurementUnit",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4e1a\u52a1\u89c4\u5219",
+          "identifier": false,
+          "domainName": "DT_Description",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e8b\u4ef6",
+      "name": "\u4e8b\u4ef6",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u7c7b\u578b",
+          "identifier": true,
+          "domainName": "DT_EventType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4e8b\u4ef6\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u89e6\u53d1",
+      "name": "\u89e6\u53d1",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u89e6\u53d1\u5668\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u89e6\u53d1\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "DT_TriggerType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u9891\u7387",
+          "identifier": false,
+          "domainName": "DT_Frequency",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8bf4\u660e",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6b65\u9aa4",
+      "name": "\u6b65\u9aa4",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5e8f\u53f7",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6b65\u9aa4\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4e1a\u52a1\u89c4\u5219",
+          "identifier": false,
+          "domainName": "DT_BusinessRule",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6587\u4ef6",
+      "name": "\u6587\u4ef6",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u6587\u4ef6\u7c7b\u578b\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6587\u4ef6",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u56fe\u7247",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u653f\u7b56",
+      "name": "\u653f\u7b56",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u653f\u7b56\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u653f\u7b56\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "DT_PolicyType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u76d1\u7ba1\u89c4\u5219",
+      "name": "\u76d1\u7ba1\u89c4\u5219",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u89c4\u5219\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u9a71\u52a8\u529b",
+          "identifier": false,
+          "domainName": "DT_InitiatedAuthority",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5408\u89c4\u72b6\u6001",
+          "identifier": false,
+          "domainName": "DT_LevelOfCompliance",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4f1a\u8ba1\u8d26\u6237",
+      "name": "\u4f1a\u8ba1\u8d26\u6237",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u8d26\u6237\u7c7b\u578b",
+          "identifier": true,
+          "domainName": "DT_AccountType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8d26\u6237\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6210\u672c",
+      "name": "\u6210\u672c",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u6210\u672c\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5355\u4f4d",
+          "identifier": false,
+          "domainName": "DT_Unit",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8d27\u5e01",
+          "identifier": false,
+          "domainName": "DT_Currency",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5ea6\u91cf",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u98ce\u9669\u6307\u6807",
+      "name": "\u98ce\u9669\u6307\u6807",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u89d2\u8272",
+      "name": "\u89d2\u8272",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u89d2\u8272\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6280\u80fd\u8981\u6c42",
+          "identifier": false,
+          "domainName": "DT_RequiredSkill",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u62a5\u8868",
+      "name": "\u62a5\u8868",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u62a5\u8868\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u63d0\u4ea4\u7ec4\u7ec7",
+          "identifier": false,
+          "domainName": "DT_BeSubmittedAuthority",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5468\u671f",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6587\u4ef6",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u56fe\u7247",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "URL",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "Template",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u5bf9\u8c61",
+      "name": "\u4e1a\u52a1\u5bf9\u8c61",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u5bf9\u8c61\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5b9e\u4f53",
+      "name": "\u5b9e\u4f53",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5b9e\u4f53\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9e\u4f53\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9e\u4f8b\u6570",
+          "identifier": false,
+          "domainName": "DT_Population",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5c5e\u6027",
+      "name": "\u5c5e\u6027",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5c5e\u6027\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u79cd\u7c7b",
+          "identifier": false,
+          "domainName": "DT_DataType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u662f\u6807\u8bc6\u7b26",
+          "identifier": false,
+          "domainName": "DT_Length",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4e1a\u52a1\u89c4\u5219",
+          "identifier": false,
+          "domainName": "DT_BusinessRule",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u57fa\u6570\u4e0b\u9650",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u57fa\u6570\u4e0a\u9650",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u57df",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "isTacit",
+          "identifier": false,
+          "domainName": "DT_YESYNO",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5408\u4f5c\u4f19\u4f34",
+      "name": "\u5408\u4f5c\u4f19\u4f34",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5408\u4f5c\u4f19\u4f34\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6c9f\u901a\u65b9\u5f0f",
+          "identifier": false,
+          "domainName": "DT_Communication",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5f71\u50cf",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5408\u4f5c\u4f19\u4f34_\u4e8b\u4ef6",
+      "name": "\u5408\u4f5c\u4f19\u4f34_\u4e8b\u4ef6",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4efb\u52a1_\u89d2\u8272",
+      "name": "\u4efb\u52a1_\u89d2\u8272",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4efb\u52a1_\u7ee9\u6548\u6307\u6807",
+      "name": "\u4efb\u52a1_\u7ee9\u6548\u6307\u6807",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4efb\u52a1_\u98ce\u9669\u6307\u6807",
+      "name": "\u4efb\u52a1_\u98ce\u9669\u6307\u6807",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u4f1a\u8ba1\u8d26\u6237",
+      "name": "\u6b65\u9aa4_\u4f1a\u8ba1\u8d26\u6237",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u751f\u6548\u65e5\u671f",
+          "identifier": true,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u8bc1\u660e",
+      "name": "\u8bc1\u660e",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u8bc1\u660e\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6587\u4ef6",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u56fe\u7247",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6d3b\u52a8_\u5173\u952e\u7ee9\u6548\u6307\u6807",
+      "name": "\u6d3b\u52a8_\u5173\u952e\u7ee9\u6548\u6307\u6807",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u76d1\u7ba1\u673a\u6784",
+      "name": "\u76d1\u7ba1\u673a\u6784",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u76d1\u7ba1\u673a\u6784\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u76d1\u7ba1\u673a\u6784_\u6cd5\u89c4",
+      "name": "\u76d1\u7ba1\u673a\u6784_\u6cd5\u89c4",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4e1a\u52a1\u9886\u57df_\u4ea7\u54c1",
+      "name": "\u4e1a\u52a1\u9886\u57df_\u4ea7\u54c1",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u751f\u6548\u65e5\u671f",
+          "identifier": true,
+          "domainName": "DT_Effective",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0",
+      "name": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u63d0\u4ea4\u65e5\u671f",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u72b6\u6001",
+          "identifier": false,
+          "domainName": "DT_LifeCycle",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u72b6\u6001\u66f4\u6539\u65e5\u671f",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b58\u5728\u95ee\u9898",
+          "identifier": false,
+          "domainName": "DT_Description",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6d41\u7a0b\u8981\u6c42",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4fe1\u606f\u9700\u6c42",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9e\u65bd\u8981\u6c42",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u9700\u6c42\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "DT_RequirementType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6587\u4ef6",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u9700\u6c42_\u5b9e\u4f53",
+      "name": "\u4e1a\u52a1\u9700\u6c42_\u5b9e\u4f53",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u5b9e\u4f53",
+      "name": "\u6b65\u9aa4_\u5b9e\u4f53",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5b9e\u4f53\u76ee\u7684",
+          "identifier": true,
+          "domainName": "DT_EntityUsage",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5b9e\u4f53_\u5b9e\u4f53\u5173\u7cfb",
+      "name": "\u5b9e\u4f53_\u5b9e\u4f53\u5173\u7cfb",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5173\u7cfb\u7c7b\u578b",
+          "identifier": true,
+          "domainName": "DT_RelationshipType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5173\u7cfb\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5f00\u59cb\u5173\u7cfb\u540d\u79f0",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7ed3\u675f\u5173\u7cfb\u540d\u79f0",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5f00\u59cb\u4e0a\u57fa\u6570",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5f00\u59cb\u8f83\u4f4e\u7684\u57fa\u6570",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7ed3\u675f\u4e0a\u57fa\u6570",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7ed3\u675f\u8f83\u4f4e\u7684\u57fa\u6570",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "LinkType",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u521b\u65b0\u9879\u76ee",
+      "name": "\u521b\u65b0\u9879\u76ee",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u9879\u76ee_\u6d3b\u52a8",
+      "name": "\u9879\u76ee_\u6d3b\u52a8",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u53d1\u5e03\u65e5\u671f",
+          "identifier": true,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7ed3\u675f\u65e5\u671f",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u9879\u76ee_\u6d3b\u52a8_\u4efb\u52a1",
+      "name": "\u9879\u76ee_\u6d3b\u52a8_\u4efb\u52a1",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4efb\u52a1\u6807\u51c6",
+      "name": "\u4efb\u52a1\u6807\u51c6",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u53c2\u8003\u7c7b\u578b",
+          "identifier": true,
+          "domainName": "DT_TaskCriteriaType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6807\u51c6\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u9879\u76ee_\u4efb\u52a1_\u57fa\u51c6",
+      "name": "\u9879\u76ee_\u4efb\u52a1_\u57fa\u51c6",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u662f\u5426\u5408\u683c",
+          "identifier": false,
+          "domainName": "DT_Boolean",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u57fa\u4e8e\u8bc1\u636e\u7684\u4efb\u52a1",
+      "name": "\u57fa\u4e8e\u8bc1\u636e\u7684\u4efb\u52a1",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u8bc1\u636e\u7c7b\u578b",
+          "identifier": true,
+          "domainName": "DT_DocumentType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8bc1\u636e\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6587\u4ef6",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u80fd\u529b\u4e3b\u9898",
+      "name": "\u80fd\u529b\u4e3b\u9898",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6d41\u7a0b\u80fd\u529b",
+      "name": "\u6d41\u7a0b\u80fd\u529b",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u80fd\u529b\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u89c4\u6a21",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u80fd\u529b\u63d0\u5347\u95ee\u9898",
+      "name": "\u80fd\u529b\u63d0\u5347\u95ee\u9898",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u540d\u79f0\u95ee\u9898",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u95ee\u9898\u8bf4\u660e",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u95ee\u9898\u6839\u6e90",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8054\u7cfb\u4eba",
+          "identifier": false,
+          "domainName": "DT_Employee",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6280\u80fd\u7ec4\u4ef6\u95ee\u9898\u89e3\u51b3\u65b9\u6848",
+      "name": "\u6280\u80fd\u7ec4\u4ef6\u95ee\u9898\u89e3\u51b3\u65b9\u6848",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u89e3\u51b3\u65b9\u6848\u7c7b\u578b",
+          "identifier": true,
+          "domainName": "DT_SolutionType",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u89e3\u51b3\u65b9\u6848\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8bf4\u660e",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6a21\u578b\u5e94\u7528\u65e5\u671f",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5efa\u6a21\u8005",
+          "identifier": false,
+          "domainName": "DT_Employee",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e8b\u4ef6_\u6d3b\u52a8",
+      "name": "\u4e8b\u4ef6_\u6d3b\u52a8",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5e8f\u53f7",
+          "identifier": true,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4f1a\u8ba1\u51c6\u5219",
+      "name": "\u4f1a\u8ba1\u51c6\u5219",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4f1a\u8ba1\u51c6\u5219\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u751f\u6548\u65e5\u671f",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5931\u6548\u65e5\u671f",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6b65\u9aa4_\u53d8\u91cf",
+      "name": "\u6b65\u9aa4_\u53d8\u91cf",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5c5e\u6027",
+          "identifier": true,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "0",
+          "tacit": false
+        },
+        {
+          "name": "\u53d8\u91cf\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4f30\u503c",
+      "name": "\u4f30\u503c",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4f30\u503c\u540d\u79f0",
+          "identifier": true,
+          "domainName": "\ub0b4\uc6a930",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4f30\u4ef7\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "DT_ValuationType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u516c\u5f0f\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "DT_FormulaType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6700\u5927\u6bd4\u5206",
+          "identifier": false,
+          "domainName": "DT_Dimension",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8ba1\u7b97\u89c4\u5219",
+          "identifier": false,
+          "domainName": "DT_CalculationRule",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4ef7\u503c\u5355\u5143",
+          "identifier": false,
+          "domainName": "DT_ValueUnit",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u56fe\u50cf",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u79cd\u7c7b",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5546\u4e1a\u5408\u4f5c\u4f19\u4f34",
+      "name": "\u5546\u4e1a\u5408\u4f5c\u4f19\u4f34",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u9500\u552e",
+          "identifier": true,
+          "domainName": "\ub0b4\uc6a9100",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7ecf\u9500\u5546",
+          "identifier": false,
+          "domainName": "\ub0b4\uc6a9200",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8d27\u5e01",
+          "identifier": false,
+          "domainName": "\ud1b5\ud654\uc77c\ub828\ubc88\ud638\uad6c\ubd84\ucf54\ub4dc",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u9500\u552e\u91d1\u989d",
+          "identifier": false,
+          "domainName": "\uac00\uaca915.4",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5229\u6da6",
+          "identifier": false,
+          "domainName": "\uac00\uaca915.4",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7ade\u4e89\u8005",
+          "identifier": false,
+          "domainName": "\ub0b4\uc6a9200",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8d22\u52a1\u62a5\u544a",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u521b\u65b0\u9879\u76ee_\u4ea7\u54c1\u6982\u5ff5",
+      "name": "\u521b\u65b0\u9879\u76ee_\u4ea7\u54c1\u6982\u5ff5",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6280\u80fd",
+      "name": "\u6280\u80fd",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u6280\u80fd\u540d\u79f0",
+          "identifier": true,
+          "domainName": "\ub0b4\uc6a9100",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5e94\u7528\u7ec4\u4ef6\u5fae\u670d\u52a1",
+      "name": "\u5e94\u7528\u7ec4\u4ef6\u5fae\u670d\u52a1",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4\u80fd\u529b\u4f7f\u80fd\u8005",
+      "name": "\u6b65\u9aa4\u80fd\u529b\u4f7f\u80fd\u8005",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u80fd\u529b\u4f7f\u80fd\u8005\u7c7b\u578b",
+          "identifier": true,
+          "domainName": "\ub0b4\uc6a910",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u80fd\u529b\u4f7f\u80fd\u8005\u540d\u79f0",
+          "identifier": true,
+          "domainName": "\ub0b4\uc6a9100",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u63cf\u8ff0",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8865\u5145\u6750\u6599",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u670d\u52a1",
+      "name": "\u670d\u52a1",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u670d\u52a1\u540d\u79f0",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8fde\u63a5",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u80fd\u529b",
+      "name": "\u4e1a\u52a1\u80fd\u529b",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u80fd\u529b\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5e8f\u5217",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5f53\u524d\u6210\u719f\u5ea6",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u6807\u6210\u719f\u5ea6",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4ef7\u503c\u94fe",
+      "name": "\u4ef7\u503c\u94fe",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6218\u7565\u80fd\u529b_\u6d3b\u52a8",
+      "name": "\u6218\u7565\u80fd\u529b_\u6d3b\u52a8",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u7528\u6237\u7ec4",
+      "name": "\u7528\u6237\u7ec4",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u7528\u6237\u7ec4\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "DT_USERGROUPTYPE",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "GroupProfile",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u7528\u6237",
+      "name": "\u7528\u6237",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u7528\u6237\u540d",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5bc6\u7801",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": true
+        },
+        {
+          "name": "\u59d3\u540d",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5f52\u5c5e\u90e8\u95e8",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7535\u5b50\u90ae\u4ef6",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7535\u8bdd",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "UserProfile",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4e0a\u6b21\u66f4\u6539\u65e5\u671f",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u7167\u7247",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u8d44\u6e90",
+      "name": "\u8d44\u6e90",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "Access",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u7528\u6237\u7ec4_\u8d44\u6e90",
+      "name": "\u7528\u6237\u7ec4_\u8d44\u6e90",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u641c\u7d22\u6743\u9650",
+      "name": "\u641c\u7d22\u6743\u9650",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u641c\u7d22\u7c7b\u578b",
+          "identifier": true,
+          "domainName": "DT_\u8bbf\u95ee\u7ea7\u522b",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u7ea6\u675f",
+      "name": "\u7ea6\u675f",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u76ee\u6807\u540d\u79f0",
+          "identifier": true,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u836f\u54c1\u79cd\u7c7b",
+          "identifier": false,
+          "domainName": "DT_\u7ea6\u675f\u7c7b\u578b",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u9879\u76ee_\u4e1a\u52a1\u9700\u6c42",
+      "name": "\u9879\u76ee_\u4e1a\u52a1\u9700\u6c42",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6280\u672f\u5206\u7c7b",
+      "name": "\u6280\u672f\u5206\u7c7b",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u6280\u672f\u5206\u7c7b\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5f71\u50cf",
+          "identifier": false,
+          "domainName": "DT_Image",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6280\u672f\u5206\u7ec4",
+      "name": "\u6280\u672f\u5206\u7ec4",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u6280\u672f\u5206\u7ec4\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4e3b\u8981\u5229\u7528",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6280\u672f",
+      "name": "\u6280\u672f",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u6280\u672f\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4e3b\u8981\u7279\u70b9",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5ba1\u67e5\u7ed3\u679c",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6b65\u9aa4_\u6280\u672f",
+      "name": "\u6b65\u9aa4_\u6280\u672f",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u62a5\u8868_\u5206\u6790\u63d0\u95ee",
+      "name": "\u62a5\u8868_\u5206\u6790\u63d0\u95ee",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u884d\u751f\u6570\u636e_\u5b9e\u4f53",
+      "name": "\u884d\u751f\u6570\u636e_\u5b9e\u4f53",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6280\u6cd5",
+      "name": "\u6280\u6cd5",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u6280\u6cd5\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6307\u5357",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6240\u9700\u8d44\u6599",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8f93\u51fa",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5ba2\u6237\u65c5\u7a0b",
+      "name": "\u5ba2\u6237\u65c5\u7a0b",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5ba2\u6237\u65c5\u7a0b\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6b65\u9aa4_\u8bc1\u660e",
+      "name": "\u6b65\u9aa4_\u8bc1\u660e",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u62a5\u8868",
+      "name": "\u6b65\u9aa4_\u62a5\u8868",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u76d1\u7ba1\u89c4\u5219",
+      "name": "\u6b65\u9aa4_\u76d1\u7ba1\u89c4\u5219",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u6587\u4ef6",
+      "name": "\u6b65\u9aa4_\u6587\u4ef6",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u653f\u7b56",
+      "name": "\u6b65\u9aa4_\u653f\u7b56",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u6280\u6cd5",
+      "name": "\u6b65\u9aa4_\u6280\u6cd5",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4e1a\u52a1\u9700\u6c42\u6539\u53d8\u5386\u53f2",
+      "name": "\u4e1a\u52a1\u9700\u6c42\u6539\u53d8\u5386\u53f2",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u72b6\u6001",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u72b6\u6001\u66f4\u6539\u65e5\u671f",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u72b6\u6001\u66f4\u6539\u8bf4\u660e",
+          "identifier": false,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4ef7\u503c\u6d41",
+      "name": "\u4ef7\u503c\u6d41",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4ef7\u503c\u6d41\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5e8f\u53f7",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u80fd\u529b\u6210\u719f\u5ea6",
+      "name": "\u4e1a\u52a1\u80fd\u529b\u6210\u719f\u5ea6",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u80fd\u529b\u6210\u719f\u5ea6\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6210\u719f\u5ea6",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6210\u719f\u5ea6\u8bf4\u660e",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u80fd\u529b\u95ee\u9898",
+      "name": "\u4e1a\u52a1\u80fd\u529b\u95ee\u9898",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u80fd\u529b\u95ee\u9898\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u95ee\u9898\u8bf4\u660e",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u539f\u56e0\u8bf4\u660e",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u975e\u529f\u80fd\u6027\u9700\u6c42",
+      "name": "\u975e\u529f\u80fd\u6027\u9700\u6c42",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u975e\u529f\u80fd\u6027\u9700\u6c42\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u72b6\u6001",
+          "identifier": false,
+          "domainName": "DT_LifeCycle",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6700\u540e\u66f4\u65b0\u65e5\u671f",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b58\u5728\u95ee\u9898",
+          "identifier": false,
+          "domainName": "DT_YESNO",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8bf4\u660e",
+          "identifier": false,
+          "domainName": "DT_HTML",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6d41\u7a0b\u8981\u6c42",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u4fe1\u606f\u9700\u6c42",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9e\u65bd\u8981\u6c42",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u9700\u6c42\u7c7b\u578b",
+          "identifier": false,
+          "domainName": "DT_RequirementType",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u975e\u529f\u80fd\u6027\u9886\u57df",
+      "name": "\u975e\u529f\u80fd\u6027\u9886\u57df",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u975e\u529f\u80fd\u6027\u9886\u57df\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5408\u4f5c\u4f19\u4f34\u5206\u7c7b",
+      "name": "\u5408\u4f5c\u4f19\u4f34\u5206\u7c7b",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4f19\u4f34\u5206\u7c7b\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u80fd\u529b_\u6d3b\u52a8",
+      "name": "\u4e1a\u52a1\u80fd\u529b_\u6d3b\u52a8",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u4fe1\u606f\u670d\u52a1",
+      "name": "\u6b65\u9aa4_\u4fe1\u606f\u670d\u52a1",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4e1a\u52a1\u903b\u8f91",
+      "name": "\u4e1a\u52a1\u903b\u8f91",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u903b\u8f91\u540d\u79f0",
+          "identifier": true,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u51b3\u7b56",
+      "name": "\u4e1a\u52a1\u51b3\u7b56",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u51b3\u7b56\u540d\u79f0",
+          "identifier": true,
+          "domainName": "",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u51b3\u7b56_\u4e1a\u52a1\u903b\u8f91",
+      "name": "\u4e1a\u52a1\u51b3\u7b56_\u4e1a\u52a1\u903b\u8f91",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4e1a\u52a1\u5206\u7c7b",
+      "name": "\u4e1a\u52a1\u5206\u7c7b",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u5206\u7c7b\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5de5\u5177",
+      "name": "\u5de5\u5177",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u5de5\u5177\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6b65\u9aa4_\u5de5\u5177",
+      "name": "\u6b65\u9aa4_\u5de5\u5177",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u7528\u6237\u89c6\u56fe\u573a\u666f",
+      "name": "\u7528\u6237\u89c6\u56fe\u573a\u666f",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u573a\u666f\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0_\u7ecf\u8425\u5e74\u5ea6",
+      "name": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0_\u7ecf\u8425\u5e74\u5ea6",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u7ecf\u8425\u5e74\u5ea6",
+      "name": "\u7ecf\u8425\u5e74\u5ea6",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u4ea7\u54c1",
+      "name": "\u6b65\u9aa4_\u4ea7\u54c1",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4ea7\u54c1",
+      "name": "\u4ea7\u54c1",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4e1a\u52a1\u5206\u7ec4",
+      "name": "\u4e1a\u52a1\u5206\u7ec4",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u5206\u7ec4\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u6761\u76ee",
+      "name": "\u4e1a\u52a1\u6761\u76ee",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u6761\u76ee\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u6e20\u9053",
+      "name": "\u6e20\u9053",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6d3b\u52a8_\u6e20\u9053",
+      "name": "\u6d3b\u52a8_\u6e20\u9053",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u884d\u751f\u6570\u636e",
+      "name": "\u884d\u751f\u6570\u636e",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u884d\u751f\u6570\u636e\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u884d\u751f\u89c4\u5219",
+          "identifier": false,
+          "domainName": "DT_Description",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6570\u636e\u64cd\u4f5c\u8bed\u8a00",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6e90\u5b9e\u4f53",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u8d28\u7591",
+      "name": "\u4e1a\u52a1\u8d28\u7591",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u8d28\u7591\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u5206\u6790\u63d0\u95ee_\u884d\u751f\u6570\u636e",
+      "name": "\u5206\u6790\u63d0\u95ee_\u884d\u751f\u6570\u636e",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4e1a\u52a1\u51b3\u7b56",
+      "name": "\u4e1a\u52a1\u51b3\u7b56",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u884d\u751f\u6570\u636e_\u4e1a\u52a1\u51b3\u7b56",
+      "name": "\u884d\u751f\u6570\u636e_\u4e1a\u52a1\u51b3\u7b56",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u884d\u751f\u6570\u636e_\u6280\u6cd5",
+      "name": "\u884d\u751f\u6570\u636e_\u6280\u6cd5",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u4e1a\u52a1\u51b3\u7b56",
+      "name": "\u6b65\u9aa4_\u4e1a\u52a1\u51b3\u7b56",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4f1a\u8ba1\u8d26\u6237_\u4f1a\u8ba1\u8d26\u6237",
+      "name": "\u4f1a\u8ba1\u8d26\u6237_\u4f1a\u8ba1\u8d26\u6237",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4f1a\u8ba1\u8d26\u6237_\u4ea7\u54c1",
+      "name": "\u4f1a\u8ba1\u8d26\u6237_\u4ea7\u54c1",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4ea7\u54c1",
+      "name": "\u4ea7\u54c1",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u77e5\u8bc6\u6a21\u578b",
+      "name": "\u77e5\u8bc6\u6a21\u578b",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u77e5\u8bc6\u6a21\u578b\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u903b\u8f91_\u77e5\u8bc6\u6a21\u578b",
+      "name": "\u4e1a\u52a1\u903b\u8f91_\u77e5\u8bc6\u6a21\u578b",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4e1a\u52a1\u903b\u8f91_\u6280\u6cd5",
+      "name": "\u4e1a\u52a1\u903b\u8f91_\u6280\u6cd5",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6218\u7565\u80fd\u529b",
+      "name": "\u6218\u7565\u80fd\u529b",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u5ba2\u6237\u76ee\u6807\u5b9e\u73b0\u573a\u666f",
+      "name": "\u5ba2\u6237\u76ee\u6807\u5b9e\u73b0\u573a\u666f",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u6280\u80fd",
+      "name": "\u6b65\u9aa4_\u6280\u80fd",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6b65\u9aa4_\u5408\u4f5c\u4f19\u4f34",
+      "name": "\u6b65\u9aa4_\u5408\u4f5c\u4f19\u4f34",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u4e1a\u52a1\u5206\u7c7b\u7c7b\u578b",
+      "name": "\u4e1a\u52a1\u5206\u7c7b\u7c7b\u578b",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u4e1a\u52a1\u5206\u7c7b\u7c7b\u578b\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5e8f\u5217",
+          "identifier": false,
+          "domainName": "DT_Sequence",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u4e1a\u52a1\u51b3\u7b56_\u5c5e\u6027",
+      "name": "\u4e1a\u52a1\u51b3\u7b56_\u5c5e\u6027",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6280\u672f\u6587\u4ef6",
+      "name": "\u6280\u672f\u6587\u4ef6",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u6280\u672f\u6587\u4ef6\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8bf4\u660e",
+          "identifier": false,
+          "domainName": "DT_Description",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u6587\u4ef6",
+          "identifier": false,
+          "domainName": "DT_File",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u7ec4\u7ec7\u673a\u6784",
+      "name": "\u7ec4\u7ec7\u673a\u6784",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u7ec4\u7ec7\u673a\u6784_\u7528\u6237",
+      "name": "\u7ec4\u7ec7\u673a\u6784_\u7528\u6237",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u804c\u4e1a",
+      "name": "\u804c\u4e1a",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u804c\u4e1a\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u804c\u4e1a\u5206\u7c7b",
+      "name": "\u804c\u4e1a\u5206\u7c7b",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "\u804c\u4e1a\u540d\u79f0",
+          "identifier": true,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u76ee\u7684",
+          "identifier": false,
+          "domainName": "DT_Purpose",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u5b9a\u4e49",
+          "identifier": false,
+          "domainName": "DT_Definition",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "\u8303\u56f4",
+          "identifier": false,
+          "domainName": "DT_Scope",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "\u7528\u6237_\u804c\u4e1a",
+      "name": "\u7528\u6237_\u804c\u4e1a",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u804c\u4e1a_\u89d2\u8272",
+      "name": "\u804c\u4e1a_\u89d2\u8272",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u7ee9\u6548\u6307\u6807_\u6570\u636e\u5b9e\u4f53",
+      "name": "\u7ee9\u6548\u6307\u6807_\u6570\u636e\u5b9e\u4f53",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u6570\u636e\u5b9e\u4f53",
+      "name": "\u6570\u636e\u5b9e\u4f53",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u5e94\u7528\u7ec4\u4ef6",
+      "name": "\u5e94\u7528\u7ec4\u4ef6",
+      "type": "entity",
+      "attributes": []
+    },
+    {
+      "id": "\u5e94\u7528\u7ec4\u4ef6_\u7ee9\u6548\u6307\u6807",
+      "name": "\u5e94\u7528\u7ec4\u4ef6_\u7ee9\u6548\u6307\u6807",
+      "type": "entity",
+      "attributes": []
+    }
+  ],
+  "relationships": [
+    {
+      "source": "\u4e1a\u52a1\u9886\u57df",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u76d1\u7ba1\u673a\u6784",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u5bf9\u8c61",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4f1a\u8ba1\u51c6\u5219",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u9886\u57df_\u4ea7\u54c1",
+      "target": "\u4e1a\u52a1\u9886\u57df",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6d3b\u52a8_\u4efb\u52a1",
+      "target": "\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6d3b\u52a8_\u5173\u952e\u7ee9\u6548\u6307\u6807",
+      "target": "\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6d41\u7a0b\u80fd\u529b",
+      "target": "\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e8b\u4ef6_\u6d3b\u52a8",
+      "target": "\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6d3b\u52a8_\u4efb\u52a1",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6210\u672c",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4efb\u52a1_\u89d2\u8272",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4efb\u52a1_\u7ee9\u6548\u6307\u6807",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4efb\u52a1_\u98ce\u9669\u6307\u6807",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u9879\u76ee_\u6d3b\u52a8_\u4efb\u52a1",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4efb\u52a1\u6807\u51c6",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6d3b\u52a8_\u5173\u952e\u7ee9\u6548\u6307\u6807",
+      "target": "\u5173\u952e\u7ee9\u6548\u6307\u6807",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4efb\u52a1_\u7ee9\u6548\u6307\u6807",
+      "target": "\u7ee9\u6548\u6307\u6807",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5408\u4f5c\u4f19\u4f34_\u4e8b\u4ef6",
+      "target": "\u4e8b\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e8b\u4ef6_\u6d3b\u52a8",
+      "target": "\u4e8b\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u5b9e\u4f53",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u76d1\u7ba1\u673a\u6784_\u6cd5\u89c4",
+      "target": "\u76d1\u7ba1\u89c4\u5219",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u4f1a\u8ba1\u8d26\u6237",
+      "target": "\u4f1a\u8ba1\u8d26\u6237",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4efb\u52a1_\u98ce\u9669\u6307\u6807",
+      "target": "\u98ce\u9669\u6307\u6807",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4efb\u52a1_\u89d2\u8272",
+      "target": "\u89d2\u8272",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5b9e\u4f53",
+      "target": "\u4e1a\u52a1\u5bf9\u8c61",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5c5e\u6027",
+      "target": "\u5b9e\u4f53",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u5b9e\u4f53",
+      "target": "\u5b9e\u4f53",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u9700\u6c42_\u5b9e\u4f53",
+      "target": "\u5b9e\u4f53",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5b9e\u4f53_\u5b9e\u4f53\u5173\u7cfb",
+      "target": "\u5b9e\u4f53",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5b9e\u4f53_\u5b9e\u4f53\u5173\u7cfb",
+      "target": "\u5b9e\u4f53",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5408\u4f5c\u4f19\u4f34_\u4e8b\u4ef6",
+      "target": "\u5408\u4f5c\u4f19\u4f34",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u76d1\u7ba1\u673a\u6784_\u6cd5\u89c4",
+      "target": "\u76d1\u7ba1\u673a\u6784",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u9700\u6c42_\u5b9e\u4f53",
+      "target": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6280\u80fd\u7ec4\u4ef6\u95ee\u9898\u89e3\u51b3\u65b9\u6848",
+      "target": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u9879\u76ee_\u6d3b\u52a8",
+      "target": "\u521b\u65b0\u9879\u76ee",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u9879\u76ee_\u6d3b\u52a8_\u4efb\u52a1",
+      "target": "\u9879\u76ee_\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u9879\u76ee_\u4efb\u52a1_\u57fa\u51c6",
+      "target": "\u9879\u76ee_\u6d3b\u52a8_\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u57fa\u4e8e\u8bc1\u636e\u7684\u4efb\u52a1",
+      "target": "\u9879\u76ee_\u4efb\u52a1_\u57fa\u51c6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6280\u80fd\u7ec4\u4ef6\u95ee\u9898\u89e3\u51b3\u65b9\u6848",
+      "target": "\u80fd\u529b\u63d0\u5347\u95ee\u9898",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4f1a\u8ba1\u8d26\u6237",
+      "target": "\u4f1a\u8ba1\u51c6\u5219",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u53d8\u91cf",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u53d8\u91cf",
+      "target": "\u5b9e\u4f53",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5546\u4e1a\u5408\u4f5c\u4f19\u4f34",
+      "target": "\u5408\u4f5c\u4f19\u4f34",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u521b\u65b0\u9879\u76ee_\u4ea7\u54c1\u6982\u5ff5",
+      "target": "\u521b\u65b0\u9879\u76ee",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4efb\u52a1",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u670d\u52a1",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u80fd\u529b",
+      "target": "\u4e1a\u52a1\u9886\u57df",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u9886\u57df",
+      "target": "\u4ef7\u503c\u94fe",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6218\u7565\u80fd\u529b_\u6d3b\u52a8",
+      "target": "\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7528\u6237\u7ec4",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7528\u6237",
+      "target": "\u7528\u6237\u7ec4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7528\u6237\u7ec4_\u8d44\u6e90",
+      "target": "\u7528\u6237\u7ec4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7528\u6237\u7ec4_\u8d44\u6e90",
+      "target": "\u8d44\u6e90",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u641c\u7d22\u6743\u9650",
+      "target": "\u7528\u6237\u7ec4_\u8d44\u6e90",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7ea6\u675f",
+      "target": "\u641c\u7d22\u6743\u9650",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u9879\u76ee_\u4e1a\u52a1\u9700\u6c42",
+      "target": "\u521b\u65b0\u9879\u76ee",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u9879\u76ee_\u4e1a\u52a1\u9700\u6c42",
+      "target": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6280\u672f\u5206\u7ec4",
+      "target": "\u6280\u672f\u5206\u7c7b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6280\u672f",
+      "target": "\u6280\u672f\u5206\u7ec4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u6280\u672f",
+      "target": "\u6280\u672f",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u62a5\u8868_\u5206\u6790\u63d0\u95ee",
+      "target": "\u62a5\u8868",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u884d\u751f\u6570\u636e_\u5b9e\u4f53",
+      "target": "\u5b9e\u4f53",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6280\u672f\u5206\u7c7b",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e8b\u4ef6",
+      "target": "\u4e1a\u52a1\u9886\u57df",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5ba2\u6237\u65c5\u7a0b",
+      "target": "\u4e8b\u4ef6_\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u8bc1\u660e",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u8bc1\u660e",
+      "target": "\u8bc1\u660e",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u89d2\u8272",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u62a5\u8868",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u62a5\u8868",
+      "target": "\u62a5\u8868",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u76d1\u7ba1\u89c4\u5219",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u76d1\u7ba1\u89c4\u5219",
+      "target": "\u76d1\u7ba1\u89c4\u5219",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6587\u4ef6",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u6587\u4ef6",
+      "target": "\u6587\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u653f\u7b56",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u653f\u7b56",
+      "target": "\u653f\u7b56",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6280\u6cd5",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u6280\u6cd5",
+      "target": "\u6280\u6cd5",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u89e6\u53d1",
+      "target": "\u4e8b\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u9700\u6c42\u6539\u53d8\u5386\u53f2",
+      "target": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4ef7\u503c\u6d41",
+      "target": "\u4e1a\u52a1\u9886\u57df",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6d3b\u52a8",
+      "target": "\u4ef7\u503c\u6d41",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u80fd\u529b\u6210\u719f\u5ea6",
+      "target": "\u4e1a\u52a1\u80fd\u529b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u975e\u529f\u80fd\u6027\u9700\u6c42",
+      "target": "\u975e\u529f\u80fd\u6027\u9886\u57df",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u975e\u529f\u80fd\u6027\u9700\u6c42",
+      "target": "\u4efb\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u975e\u529f\u80fd\u6027\u9886\u57df",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5408\u4f5c\u4f19\u4f34\u5206\u7c7b",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5408\u4f5c\u4f19\u4f34",
+      "target": "\u5408\u4f5c\u4f19\u4f34\u5206\u7c7b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u80fd\u529b\u95ee\u9898",
+      "target": "\u4e1a\u52a1\u80fd\u529b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u80fd\u529b_\u6d3b\u52a8",
+      "target": "\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u80fd\u529b_\u6d3b\u52a8",
+      "target": "\u4e1a\u52a1\u80fd\u529b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u4fe1\u606f\u670d\u52a1",
+      "target": "\u5e94\u7528\u7ec4\u4ef6\u5fae\u670d\u52a1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u903b\u8f91",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u51b3\u7b56",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u51b3\u7b56_\u4e1a\u52a1\u903b\u8f91",
+      "target": "\u4e1a\u52a1\u51b3\u7b56",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u51b3\u7b56_\u4e1a\u52a1\u903b\u8f91",
+      "target": "\u4e1a\u52a1\u903b\u8f91",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u653f\u7b56",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u76d1\u7ba1\u89c4\u5219",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u6280\u6cd5",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u62a5\u8868",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u6587\u4ef6",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u8bc1\u660e",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u4fe1\u606f\u670d\u52a1",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u4f1a\u8ba1\u8d26\u6237",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u6280\u672f",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u5de5\u5177",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u5de5\u5177",
+      "target": "\u5de5\u5177",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u9879\u76ee_\u4efb\u52a1_\u57fa\u51c6",
+      "target": "\u4efb\u52a1\u6807\u51c6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5de5\u5177",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0_\u7ecf\u8425\u5e74\u5ea6",
+      "target": "\u4e1a\u52a1\u9886\u57df",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0",
+      "target": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0_\u7ecf\u8425\u5e74\u5ea6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u9879\u76ee_\u6d3b\u52a8",
+      "target": "\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u4ea7\u54c1",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u4ea7\u54c1",
+      "target": "\u4ea7\u54c1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u6761\u76ee",
+      "target": "\u4e1a\u52a1\u5206\u7ec4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6d3b\u52a8_\u6e20\u9053",
+      "target": "\u6d3b\u52a8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6d3b\u52a8_\u6e20\u9053",
+      "target": "\u6e20\u9053",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7528\u6237\u89c6\u56fe\u573a\u666f",
+      "target": "\u6d3b\u52a8_\u6e20\u9053",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u8d28\u7591",
+      "target": "\u4e1a\u52a1\u5bf9\u8c61",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5206\u6790\u63d0\u95ee_\u884d\u751f\u6570\u636e",
+      "target": "\u4e1a\u52a1\u8d28\u7591",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5206\u6790\u63d0\u95ee_\u884d\u751f\u6570\u636e",
+      "target": "\u884d\u751f\u6570\u636e",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u9886\u57df_\u4ea7\u54c1",
+      "target": "\u4ea7\u54c1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u884d\u751f\u6570\u636e_\u5b9e\u4f53",
+      "target": "\u884d\u751f\u6570\u636e",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u884d\u751f\u6570\u636e_\u4e1a\u52a1\u51b3\u7b56",
+      "target": "\u4e1a\u52a1\u51b3\u7b56",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u884d\u751f\u6570\u636e_\u4e1a\u52a1\u51b3\u7b56",
+      "target": "\u884d\u751f\u6570\u636e",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u62a5\u8868_\u5206\u6790\u63d0\u95ee",
+      "target": "\u4e1a\u52a1\u8d28\u7591",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u884d\u751f\u6570\u636e_\u6280\u6cd5",
+      "target": "\u884d\u751f\u6570\u636e",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u884d\u751f\u6570\u636e_\u6280\u6cd5",
+      "target": "\u6280\u6cd5",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u884d\u751f\u6570\u636e",
+      "target": "\u62a5\u8868",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u4e1a\u52a1\u51b3\u7b56",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u4e1a\u52a1\u51b3\u7b56",
+      "target": "\u4e1a\u52a1\u51b3\u7b56",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4f1a\u8ba1\u8d26\u6237_\u4f1a\u8ba1\u8d26\u6237",
+      "target": "\u4f1a\u8ba1\u8d26\u6237",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4f1a\u8ba1\u8d26\u6237_\u4f1a\u8ba1\u8d26\u6237",
+      "target": "\u4f1a\u8ba1\u8d26\u6237",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4f1a\u8ba1\u8d26\u6237_\u4ea7\u54c1",
+      "target": "\u4f1a\u8ba1\u8d26\u6237",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4f1a\u8ba1\u8d26\u6237_\u4ea7\u54c1",
+      "target": "\u4ea7\u54c1",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u77e5\u8bc6\u6a21\u578b",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u903b\u8f91_\u77e5\u8bc6\u6a21\u578b",
+      "target": "\u4e1a\u52a1\u903b\u8f91",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u903b\u8f91_\u77e5\u8bc6\u6a21\u578b",
+      "target": "\u77e5\u8bc6\u6a21\u578b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u903b\u8f91_\u6280\u6cd5",
+      "target": "\u4e1a\u52a1\u903b\u8f91",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u903b\u8f91_\u6280\u6cd5",
+      "target": "\u6280\u6cd5",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6218\u7565\u80fd\u529b_\u6d3b\u52a8",
+      "target": "\u6218\u7565\u80fd\u529b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u6d41\u7a0b\u521b\u65b0_\u7ecf\u8425\u5e74\u5ea6",
+      "target": "\u7ecf\u8425\u5e74\u5ea6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u80fd\u529b\u63d0\u5347\u95ee\u9898",
+      "target": "\u6d41\u7a0b\u80fd\u529b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6280\u80fd",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u6280\u80fd",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u6280\u80fd",
+      "target": "\u6280\u80fd",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u5408\u4f5c\u4f19\u4f34",
+      "target": "\u6b65\u9aa4",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6b65\u9aa4_\u5408\u4f5c\u4f19\u4f34",
+      "target": "\u5408\u4f5c\u4f19\u4f34",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u5206\u7c7b",
+      "target": "\u516c\u53f8",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u5206\u7c7b\u7c7b\u578b",
+      "target": "\u4e1a\u52a1\u5206\u7c7b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u5206\u7ec4",
+      "target": "\u4e1a\u52a1\u5206\u7c7b\u7c7b\u578b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u51b3\u7b56_\u5c5e\u6027",
+      "target": "\u5c5e\u6027",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u4e1a\u52a1\u51b3\u7b56_\u5c5e\u6027",
+      "target": "\u4e1a\u52a1\u51b3\u7b56",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u6280\u672f\u6587\u4ef6",
+      "target": "\u6280\u672f",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7ec4\u7ec7\u673a\u6784_\u7528\u6237",
+      "target": "\u7ec4\u7ec7\u673a\u6784",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7ec4\u7ec7\u673a\u6784_\u7528\u6237",
+      "target": "\u7528\u6237",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u804c\u4e1a",
+      "target": "\u804c\u4e1a\u5206\u7c7b",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7528\u6237_\u804c\u4e1a",
+      "target": "\u7528\u6237",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7528\u6237_\u804c\u4e1a",
+      "target": "\u804c\u4e1a",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u804c\u4e1a_\u89d2\u8272",
+      "target": "\u89d2\u8272",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u804c\u4e1a_\u89d2\u8272",
+      "target": "\u804c\u4e1a",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7ee9\u6548\u6307\u6807",
+      "target": "\u4e1a\u52a1\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7ee9\u6548\u6307\u6807_\u6570\u636e\u5b9e\u4f53",
+      "target": "\u7ee9\u6548\u6307\u6807",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u7ee9\u6548\u6307\u6807_\u6570\u636e\u5b9e\u4f53",
+      "target": "\u6570\u636e\u5b9e\u4f53",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5e94\u7528\u7ec4\u4ef6_\u7ee9\u6548\u6307\u6807",
+      "target": "\u7ee9\u6548\u6307\u6807",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "\u5e94\u7528\u7ec4\u4ef6_\u7ee9\u6548\u6307\u6807",
+      "target": "\u5e94\u7528\u7ec4\u4ef6",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+    "entities": [
+      { "id": "metamodel", "name": "元模型", "group": 1, "level": 0 },
+      { "id": "category", "name": "分类", "group": 2, "level": 1 },
+      { "id": "currency", "name": "币种", "group": 3, "level": 2 },
+      { "id": "lifecycle", "name": "分类生命周期", "group": 3, "level": 2 },
+      { "id": "phone_channel", "name": "电话支付终端渠道", "group": 4, "level": 3 },
+      { "id": "group", "name": "群组", "group": 3, "level": 2 },
+      { "id": "location", "name": "分类和位置关系", "group": 3, "level": 2 },
+      { "id": "participant", "name": "分类和参与人关系", "group": 3, "level": 2 },
+      { "id": "role", "name": "分类和参与人角色关系", "group": 3, "level": 2 },
+      { "id": "rating", "name": "评级分类", "group": 3, "level": 2 },
+      { "id": "atm", "name": "自助设备渠道", "group": 4, "level": 3 },
+      { "id": "category_relation", "name": "分类和分类关系", "group": 3, "level": 2 },
+      { "id": "customer_group", "name": "客户群组", "group": 4, "level": 3 },
+      { "id": "pos", "name": "POS终端渠道", "group": 4, "level": 3 },
+      { "id": "special_list", "name": "特殊名单", "group": 4, "level": 3 },
+      { "id": "industry", "name": "行业", "group": 3, "level": 2 },
+      { "id": "channel", "name": "渠道", "group": 3, "level": 2 },
+      { "id": "channel_category", "name": "渠道分类", "group": 3, "level": 2 }
+    ],
+    "relationships": [
+      { "target": "metamodel", "source": "category", "type": "Composition" },
+      { "source": "category", "target": "currency", "type": "Association" },
+      { "source": "category", "target": "lifecycle", "type": "Association" },
+      { "source": "category", "target": "group", "type": "Association" },
+      { "source": "category", "target": "channel_category", "type": "Association" },
+      { "source": "channel", "target": "phone_channel", "type": "Generalization" },
+      { "source": "channel", "target": "atm", "type": "Association" },
+      { "source": "channel", "target": "pos", "type": "Association" },
+      { "source": "group", "target": "customer_group", "type": "Association" },
+      { "source": "group", "target": "special_list", "type": "Association" },
+      { "source": "category", "target": "location", "type": "Composition" },
+      { "source": "category", "target": "category_relation", "type": "Composition" },
+      { "source": "category", "target": "role", "type": "Composition" },
+      { "source": "category", "target": "participant", "type": "Composition" },
+      { "source": "category", "target": "industry", "type": "Association" },
+      { "source": "category", "target": "channel", "type": "Association" }
+    ]
+  }
