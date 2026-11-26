@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "vue-jointjs", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 5288 },
+    { "name": "impact-mock", "runtimeExecutable": "npm", "runtimeArgs": ["run", "mock:impact"], "port": 5289 }
+  ]
+}

@@ -1,0 +1,3032 @@
+{
+  "group_name": "银行业务模型",
+  "entities": [
+    {
+      "id": "客户",
+      "name": "客户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "客户号",
+          "identifier": true,
+          "domainName": "DT_CustId",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "客户名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "证件类型",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "证件号码",
+          "identifier": false,
+          "domainName": "DT_IdNo",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "客户状态",
+          "identifier": false,
+          "domainName": "DT_Status",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "个人客户",
+      "name": "个人客户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "姓名",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "性别",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "出生日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "职业",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "年收入",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "对公客户",
+      "name": "对公客户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "企业名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "统一社会信用代码",
+          "identifier": false,
+          "domainName": "DT_Usci",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "注册资本",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "所属行业",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "法定代表人",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "客户联系信息",
+      "name": "客户联系信息",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "联系方式编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "手机号",
+          "identifier": false,
+          "domainName": "DT_Phone",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "地址",
+          "identifier": false,
+          "domainName": "DT_Address",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "电子邮箱",
+          "identifier": false,
+          "domainName": "DT_Email",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "客户风险评级",
+      "name": "客户风险评级",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "评级编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "风险等级",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "评级日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "有效期至",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "KYC尽职调查",
+      "name": "KYC尽职调查",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "尽调编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "尽调结论",
+          "identifier": false,
+          "domainName": "DT_Text",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "尽调日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "客户关系",
+      "name": "客户关系",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "关系编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "关系类型",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "客户经理",
+      "name": "客户经理",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "员工号",
+          "identifier": true,
+          "domainName": "DT_EmpId",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "姓名",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "所属团队",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "客户分群",
+      "name": "客户分群",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "分群编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "分群名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "分群规则",
+          "identifier": false,
+          "domainName": "DT_Text",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "银行机构",
+      "name": "银行机构",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "机构号",
+          "identifier": true,
+          "domainName": "DT_OrgId",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "机构名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "机构层级",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "营业网点",
+      "name": "营业网点",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "网点号",
+          "identifier": true,
+          "domainName": "DT_OrgId",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "网点地址",
+          "identifier": false,
+          "domainName": "DT_Address",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "营业时间",
+          "identifier": false,
+          "domainName": "DT_Text",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "员工",
+      "name": "员工",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "员工号",
+          "identifier": true,
+          "domainName": "DT_EmpId",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "姓名",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "岗位",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "柜员",
+      "name": "柜员",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "柜员号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "权限级别",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "渠道",
+      "name": "渠道",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "渠道代码",
+          "identifier": true,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "渠道名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "手机银行",
+      "name": "手机银行",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "应用版本",
+          "identifier": false,
+          "domainName": "DT_Text",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "网上银行",
+      "name": "网上银行",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "证书类型",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "ATM终端",
+      "name": "ATM终端",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "终端号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "布放地址",
+          "identifier": false,
+          "domainName": "DT_Address",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "产品",
+      "name": "产品",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "产品代码",
+          "identifier": true,
+          "domainName": "DT_ProdId",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "产品名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "产品状态",
+          "identifier": false,
+          "domainName": "DT_Status",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "上市日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "存款产品",
+      "name": "存款产品",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "存期",
+          "identifier": false,
+          "domainName": "DT_Term",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "起存金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "贷款产品",
+      "name": "贷款产品",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "贷款用途",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "最长期限",
+          "identifier": false,
+          "domainName": "DT_Term",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "还款方式",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "理财产品",
+      "name": "理财产品",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "风险等级",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "预期收益率",
+          "identifier": false,
+          "domainName": "DT_Rate",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "募集期",
+          "identifier": false,
+          "domainName": "DT_Text",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "银行卡产品",
+      "name": "银行卡产品",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "卡组织",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "卡等级",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "利率",
+      "name": "利率",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "利率编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "基准利率",
+          "identifier": false,
+          "domainName": "DT_Rate",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "浮动比例",
+          "identifier": false,
+          "domainName": "DT_Rate",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "生效日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "费率",
+      "name": "费率",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "费率编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "费率值",
+          "identifier": false,
+          "domainName": "DT_Rate",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "收费方式",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "币种",
+      "name": "币种",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "币种代码",
+          "identifier": true,
+          "domainName": "DT_Ccy",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "币种名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "汇率",
+      "name": "汇率",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "汇率编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "买入价",
+          "identifier": false,
+          "domainName": "DT_Rate",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "卖出价",
+          "identifier": false,
+          "domainName": "DT_Rate",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "牌价日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "账户",
+      "name": "账户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "账号",
+          "identifier": true,
+          "domainName": "DT_AcctNo",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "开户日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "账户状态",
+          "identifier": false,
+          "domainName": "DT_Status",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "存款账户",
+      "name": "存款账户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "可用余额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "冻结金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "活期账户",
+      "name": "活期账户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "透支额度",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "定期账户",
+      "name": "定期账户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "到期日",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "自动转存",
+          "identifier": false,
+          "domainName": "DT_Flag",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "贷款账户",
+      "name": "贷款账户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "贷款余额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "逾期本金",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "账户余额",
+      "name": "账户余额",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "余额日期",
+          "identifier": true,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "账面余额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "可用余额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "账户冻结",
+      "name": "账户冻结",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "冻结编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "冻结原因",
+          "identifier": false,
+          "domainName": "DT_Text",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "冻结机关",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "计息",
+      "name": "计息",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "计息编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "计息基数",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "应计利息",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "交易流水",
+      "name": "交易流水",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "流水号",
+          "identifier": true,
+          "domainName": "DT_TxnId",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "交易时间",
+          "identifier": false,
+          "domainName": "DT_DateTime",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "交易金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "借贷标志",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "摘要",
+          "identifier": false,
+          "domainName": "DT_Text",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "交易类型",
+      "name": "交易类型",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "交易码",
+          "identifier": true,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "交易名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "支付指令",
+      "name": "支付指令",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "指令编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "收款账号",
+          "identifier": false,
+          "domainName": "DT_AcctNo",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "指令状态",
+          "identifier": false,
+          "domainName": "DT_Status",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "转账汇款",
+      "name": "转账汇款",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "汇款方式",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "附言",
+          "identifier": false,
+          "domainName": "DT_Text",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "跨行清算",
+      "name": "跨行清算",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "清算批次",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "清算日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "清算系统",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "资金结算",
+      "name": "资金结算",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "结算编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "结算金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "授信额度",
+      "name": "授信额度",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "额度编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "授信金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "已用额度",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "到期日",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "授信审批",
+      "name": "授信审批",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "审批编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "审批结论",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "审批日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "贷款申请",
+      "name": "贷款申请",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "申请编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "申请金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "申请日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "合同",
+      "name": "合同",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "合同编号",
+          "identifier": true,
+          "domainName": "DT_ContractId",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "签订日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "合同状态",
+          "identifier": false,
+          "domainName": "DT_Status",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "贷款合同",
+      "name": "贷款合同",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "合同金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "执行利率",
+          "identifier": false,
+          "domainName": "DT_Rate",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "贷款期限",
+          "identifier": false,
+          "domainName": "DT_Term",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "担保合同",
+      "name": "担保合同",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "担保方式",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "担保金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "抵押物",
+      "name": "抵押物",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "押品编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "押品类型",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "评估价值",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "押品估值",
+      "name": "押品估值",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "估值编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "估值金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "估值日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "保证人",
+      "name": "保证人",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "保证人编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "保证能力",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "放款",
+      "name": "放款",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "借据号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "放款金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "放款日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "还款计划",
+      "name": "还款计划",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "期次",
+          "identifier": true,
+          "domainName": "DT_Int",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "应还本金",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "应还利息",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "应还日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "还款记录",
+      "name": "还款记录",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "还款流水号",
+          "identifier": true,
+          "domainName": "DT_TxnId",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "实还金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "逾期记录",
+      "name": "逾期记录",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "逾期编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "逾期天数",
+          "identifier": false,
+          "domainName": "DT_Int",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "罚息",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "五级分类",
+      "name": "五级分类",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "分类编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "分类结果",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "认定日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "贷款损失准备",
+      "name": "贷款损失准备",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "计提编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "计提金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "银行卡",
+      "name": "银行卡",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "卡号",
+          "identifier": true,
+          "domainName": "DT_CardNo",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "有效期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "卡状态",
+          "identifier": false,
+          "domainName": "DT_Status",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "信用卡",
+      "name": "信用卡",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "信用额度",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "账单日",
+          "identifier": false,
+          "domainName": "DT_Int",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "借记卡",
+      "name": "借记卡",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "绑定账号",
+          "identifier": false,
+          "domainName": "DT_AcctNo",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "信用卡账单",
+      "name": "信用卡账单",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "账单编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "账单金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "最低还款额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "积分账户",
+      "name": "积分账户",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "积分余额",
+          "identifier": false,
+          "domainName": "DT_Int",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "反洗钱监测",
+      "name": "反洗钱监测",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "监测编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "命中规则",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "预警等级",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "可疑交易报告",
+      "name": "可疑交易报告",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "报告编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "上报日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "大额交易报告",
+      "name": "大额交易报告",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "报告编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "上报日期",
+          "identifier": false,
+          "domainName": "DT_Date",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "制裁名单",
+      "name": "制裁名单",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "名单编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "名单来源",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "风险预警",
+      "name": "风险预警",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "预警编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "预警类型",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "处置状态",
+          "identifier": false,
+          "domainName": "DT_Status",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "监管报送",
+      "name": "监管报送",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "报送编号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "报表代码",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "报送期次",
+          "identifier": false,
+          "domainName": "DT_Text",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "会计科目",
+      "name": "会计科目",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "科目号",
+          "identifier": true,
+          "domainName": "DT_Code",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "科目名称",
+          "identifier": false,
+          "domainName": "DT_Name",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "余额方向",
+          "identifier": false,
+          "domainName": "DT_Code",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "会计分录",
+      "name": "会计分录",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "分录号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "借方金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "贷方金额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "总账",
+      "name": "总账",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "账务日期",
+          "identifier": true,
+          "domainName": "DT_Date",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "科目余额",
+          "identifier": false,
+          "domainName": "DT_Amount",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    },
+    {
+      "id": "日终批处理",
+      "name": "日终批处理",
+      "type": "entity",
+      "attributes": [
+        {
+          "name": "批次号",
+          "identifier": true,
+          "domainName": "DT_Id",
+          "lowerCardinality": "1",
+          "upperCardinality": "1",
+          "tacit": false
+        },
+        {
+          "name": "执行状态",
+          "identifier": false,
+          "domainName": "DT_Status",
+          "lowerCardinality": "0",
+          "upperCardinality": "1",
+          "tacit": false
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "个人客户",
+      "target": "客户",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "对公客户",
+      "target": "客户",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "存款账户",
+      "target": "账户",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款账户",
+      "target": "账户",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "活期账户",
+      "target": "存款账户",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "定期账户",
+      "target": "存款账户",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "存款产品",
+      "target": "产品",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款产品",
+      "target": "产品",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "理财产品",
+      "target": "产品",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "银行卡产品",
+      "target": "产品",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款合同",
+      "target": "合同",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "担保合同",
+      "target": "合同",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "信用卡",
+      "target": "银行卡",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "借记卡",
+      "target": "银行卡",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "手机银行",
+      "target": "渠道",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "网上银行",
+      "target": "渠道",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "ATM终端",
+      "target": "渠道",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "营业网点",
+      "target": "银行机构",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "柜员",
+      "target": "员工",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "客户经理",
+      "target": "员工",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "转账汇款",
+      "target": "支付指令",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "可疑交易报告",
+      "target": "监管报送",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "大额交易报告",
+      "target": "监管报送",
+      "type": "Generalization",
+      "startUpperCardinality": "1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "客户联系信息",
+      "target": "客户",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "客户风险评级",
+      "target": "客户",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "KYC尽职调查",
+      "target": "客户",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "账户余额",
+      "target": "账户",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "账户冻结",
+      "target": "账户",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "计息",
+      "target": "存款账户",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "还款计划",
+      "target": "贷款合同",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "放款",
+      "target": "贷款合同",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "还款记录",
+      "target": "还款计划",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "逾期记录",
+      "target": "贷款账户",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "信用卡账单",
+      "target": "信用卡",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "积分账户",
+      "target": "信用卡",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "会计分录",
+      "target": "交易流水",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "押品估值",
+      "target": "抵押物",
+      "type": "Composition",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "客户关系",
+      "target": "客户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "客户",
+      "target": "客户经理",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "客户",
+      "target": "客户分群",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "客户经理",
+      "target": "营业网点",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "员工",
+      "target": "银行机构",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "柜员",
+      "target": "营业网点",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "账户",
+      "target": "客户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "账户",
+      "target": "产品",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "账户",
+      "target": "币种",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "账户",
+      "target": "银行机构",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "账户",
+      "target": "会计科目",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "计息",
+      "target": "利率",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款账户",
+      "target": "贷款合同",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "产品",
+      "target": "币种",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "存款产品",
+      "target": "利率",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款产品",
+      "target": "利率",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "理财产品",
+      "target": "费率",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "银行卡产品",
+      "target": "费率",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "汇率",
+      "target": "币种",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "交易流水",
+      "target": "账户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "交易流水",
+      "target": "交易类型",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "交易流水",
+      "target": "渠道",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "交易流水",
+      "target": "币种",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "交易流水",
+      "target": "柜员",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "交易流水",
+      "target": "费率",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "支付指令",
+      "target": "账户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "支付指令",
+      "target": "渠道",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "交易流水",
+      "target": "支付指令",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "跨行清算",
+      "target": "支付指令",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "资金结算",
+      "target": "跨行清算",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "资金结算",
+      "target": "会计科目",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "转账汇款",
+      "target": "汇率",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "授信额度",
+      "target": "客户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "授信额度",
+      "target": "客户风险评级",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "授信审批",
+      "target": "授信额度",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "授信审批",
+      "target": "贷款申请",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款申请",
+      "target": "客户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款申请",
+      "target": "贷款产品",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "合同",
+      "target": "客户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款合同",
+      "target": "授信额度",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款合同",
+      "target": "贷款产品",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款合同",
+      "target": "利率",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "担保合同",
+      "target": "贷款合同",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "担保合同",
+      "target": "抵押物",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "担保合同",
+      "target": "保证人",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "保证人",
+      "target": "客户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "放款",
+      "target": "账户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "还款记录",
+      "target": "交易流水",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "逾期记录",
+      "target": "还款计划",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "五级分类",
+      "target": "贷款账户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "五级分类",
+      "target": "逾期记录",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "贷款损失准备",
+      "target": "五级分类",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "贷款损失准备",
+      "target": "会计科目",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "银行卡",
+      "target": "账户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "银行卡",
+      "target": "银行卡产品",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "银行卡",
+      "target": "客户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "信用卡",
+      "target": "授信额度",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "信用卡账单",
+      "target": "交易流水",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "反洗钱监测",
+      "target": "交易流水",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "反洗钱监测",
+      "target": "客户",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "反洗钱监测",
+      "target": "制裁名单",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "可疑交易报告",
+      "target": "反洗钱监测",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "大额交易报告",
+      "target": "交易流水",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "风险预警",
+      "target": "客户风险评级",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "风险预警",
+      "target": "逾期记录",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "风险预警",
+      "target": "反洗钱监测",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    },
+    {
+      "source": "监管报送",
+      "target": "银行机构",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "监管报送",
+      "target": "总账",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "会计分录",
+      "target": "会计科目",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "总账",
+      "target": "会计科目",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "总账",
+      "target": "会计分录",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "日终批处理",
+      "target": "计息",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "日终批处理",
+      "target": "总账",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "1"
+    },
+    {
+      "source": "日终批处理",
+      "target": "贷款损失准备",
+      "type": "Association",
+      "startUpperCardinality": "-1",
+      "startLowerCardinality": "0",
+      "endUpperCardinality": "1",
+      "endLowerCardinality": "0"
+    }
+  ]
+}

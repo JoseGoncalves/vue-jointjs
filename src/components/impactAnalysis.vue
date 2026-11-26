@@ -27,7 +27,7 @@ export default {
     },
     methods: {
         async fetchData() {
-            const response = await fetch('/data/data.json');
+            const response = await fetch('/data/data_2.json');
             this.graphData = await response.json();
             this.createGraph(this.graphData); // 在数据加载完成后创建图形
         },

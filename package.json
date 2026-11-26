@@ -10,6 +10,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
+    "mock:impact": "node server/impact-mock.mjs",
+    "test:provider": "node scripts/provider_parity.mjs",
     "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --ignore-path .gitignore",
     "lint:fix": "npm run lint -- --fix",
     "clean": "rimraf dist node_modules"

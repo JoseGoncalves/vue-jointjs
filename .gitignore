@@ -36,6 +36,7 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+vue-jointjs/public/data/*.json
 
 # Development files that should be excluded
 src/test*.html

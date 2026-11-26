@@ -52,6 +52,8 @@
       "id": "业务组件",
       "name": "业务组件",
       "type": "entity",
+      "group": "2",
+      "level": 100,
       "attributes": [
         {
           "name": "组件名称",

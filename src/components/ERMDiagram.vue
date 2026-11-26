@@ -29,7 +29,7 @@ export default {
     const loadData = async () => {
       try {
         console.log('开始加载数据...');
-        const response = await fetch('data/data4.json');
+        const response = await fetch('data/data_2.json');
         if (!response.ok) {
           throw new Error(`HTTP error! status: ${response.status}`);
         }

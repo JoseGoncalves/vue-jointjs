@@ -14,9 +14,9 @@
       { "id": "category_relation", "name": "分类和分类关系", "group": 3, "level": 2 },
       { "id": "customer_group", "name": "客户群组", "group": 4, "level": 3 },
       { "id": "pos", "name": "POS终端渠道", "group": 4, "level": 3 },
-      { "id": "special_list", "name": "特殊名单", "group": 4, "level": 3 },
+      { "id": "special_list", "name": "特殊名单", "group": "4", "level": 3 },
       { "id": "industry", "name": "行业", "group": 3, "level": 2 },
-      { "id": "channel", "name": "渠道", "group": 3, "level": 2 },
+      { "id": "channel", "name": "渠道", "group": 3, "level": 20 },
       { "id": "channel_category", "name": "渠道分类", "group": 3, "level": 2 }
     ],
     "relationships": [
