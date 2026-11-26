@@ -44,6 +44,9 @@ src/components/ERMDiagram_debug.vue
 src/components/ERMDiagram_v*.vue
 src/components/input.xml
 
+# ERM model files (XML)
+*.erm
+
 # Build artifacts and generated files
 vue-app/
 *.tgz
