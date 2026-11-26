@@ -86,10 +86,18 @@
           <input type="range" min="1" max="4" v-model.number="depth" class="ia-range" />
           <b class="ia-depth">{{ depth }} 跳</b>
         </div>
+        <!-- 布局只能三选一：横向位置的含义（无 / 传播距离 / 业务阶段）必须唯一 -->
         <div class="ia-row">
-          <label>同心层级布局</label>
-          <span class="ia-row-note"></span>
-          <button class="ia-switch" :class="{ on: radial }" @click="radial = !radial"><i></i></button>
+          <label>布局</label>
+          <div class="ia-seg ia-seg-layout">
+            <button v-for="l in LAYOUTS" :key="l.key" :class="{ on: layout === l.key }" @click="layout = l.key">{{ l.label }}</button>
+          </div>
+        </div>
+        <p class="ia-layout-note">{{ layoutNote }}</p>
+        <div class="ia-row">
+          <label>按类型显示形状</label>
+          <span class="ia-row-note">类型 → 形状 · 动词/宾语 → 图标</span>
+          <button class="ia-switch" :class="{ on: semantic }" @click="semantic = !semantic"><i></i></button>
         </div>
       </section>
 
@@ -249,24 +257,70 @@
             <b>{{ g.byId.get(s.from).name }} → {{ g.byId.get(s.to).name }}</b>
             <span>{{ s.rule }}</span>
             <em>{{ STATE_LABEL[s.stateFrom] || '' }} → {{ STATE_LABEL[s.stateTo] }}</em>
+            <small v-if="s.attrFrom || s.attrTo" class="ia-rule-field">
+              字段：{{ g.byId.get(s.from).name }} · {{ s.attrFrom || '（实体级）' }} → {{ g.byId.get(s.to).name }} · {{ s.attrTo || '（字段待确认）' }}
+            </small>
           </li>
         </ol>
       </div>
     </transition>
 
-    <!-- 图例 -->
-    <div class="ia-legend" v-show="!focusSteps.length">
-      <div class="ia-legend-bar">
-        <span>低</span><i></i><span>高</span>
+    <!-- 图例：跟随模式。空闲时颜色表示连接度；分析时颜色表示影响度；聚焦传播链时收成一行移到左上 -->
+    <div class="ia-legend" :class="{ focus: focusSteps.length }">
+      <div class="ia-legend-head">
+        <b>{{ result ? '影响图例' : '图例' }}</b>
+        <button v-if="semantic && !focusSteps.length" class="ia-legend-more" @click="legendOpen = !legendOpen">{{ legendOpen ? '收起' : '全部图例' }}</button>
       </div>
-      <div class="ia-legend-items">
-        <span><em class="src"></em>变更源</span>
-        <span><em class="proven"></em>已证实</span>
-        <span><em class="reach"></em>可达</span>
-        <span><em class="dim"></em>未波及</span>
-      </div>
-      <div class="ia-keys">拖拽旋转 · 滚轮缩放 · 右键平移 · Esc 返回</div>
+      <template v-if="result">
+        <div class="ia-legend-bar"><span>影响度 低</span><i></i><span>高</span></div>
+        <div class="ia-legend-items">
+          <span><em class="src"></em>变更源</span>
+          <span><em class="proven"></em>{{ EVIDENCE_LABEL.PROVEN }}（实心）</span>
+          <span><em class="reach"></em>{{ EVIDENCE_LABEL.REACHABLE }}（线框，待核对）</span>
+          <span><em class="dim"></em>未波及</span>
+        </div>
+        <div v-if="pipeline && !focusSteps.length" class="ia-legend-items ia-legend-board">
+          <span>流程看板：</span>
+          <span><em class="blk proven"></em>{{ EVIDENCE_LABEL.PROVEN }}</span>
+          <span><em class="blk reach"></em>{{ EVIDENCE_LABEL.REACHABLE }}</span>
+          <span><em class="blk related"></em>相关（邻域）</span>
+          <span><em class="blk unloaded"></em>结果未载入</span>
+        </div>
+      </template>
+      <div v-else class="ia-legend-bar ia-legend-idle"><span>节点颜色 = 连接度：少</span><i></i><span>多</span></div>
+      <template v-if="semantic && !focusSteps.length">
+        <!-- 按业务阶段时左下是结构层标签区：形状对照收进"全部图例" -->
+        <div v-if="legendOpen || !pipeline" class="ia-legend-sem">
+          <span v-for="k in LEGEND_KINDS" :key="k.key"><b>{{ k.glyph }}</b>{{ k.label }}</span>
+        </div>
+        <template v-if="legendOpen">
+          <div class="ia-legend-sem"><i>动作</i><span v-for="a in LEGEND_ACTIONS" :key="a.key">{{ a.icon }}{{ a.label }}</span></div>
+          <div class="ia-legend-sem"><i>对象（右下角标）</i><span v-for="o in LEGEND_OBJECTS" :key="o.key">{{ o.icon }}{{ o.label }}</span></div>
+        </template>
+      </template>
+      <div v-if="!focusSteps.length && !pipeline" class="ia-keys">拖拽旋转 · 滚轮缩放 · 右键平移 · Esc 返回</div>
     </div>
+
+    <!-- 流程看板正视详情：完整任务名 + 本次分析对每个任务的判定 -->
+    <transition name="ia-fade">
+      <div v-if="boardDetail" class="ia-board-detail" @click.self="boardDetail = null">
+        <div class="ia-board-card">
+          <div class="ia-board-head">
+            <b>{{ boardDetail.title }}</b>
+            <span v-if="boardDetail.auto" class="ia-board-auto">自动版式 · 非原图排版</span>
+            <span class="ia-chain-sub">{{ boardDetail.summary }}</span>
+            <button class="ia-icon-btn sm" @click="boardDetail = null">✕</button>
+          </div>
+          <img :src="boardDetail.image" alt="" />
+          <ul class="ia-board-tasks">
+            <li v-for="t in boardDetail.tasks" :key="t.name" :class="t.verdict" @click="t.focusable && focusFromBoard(t.id)">
+              <i></i><span>{{ t.name }}</span><em>{{ t.label }}</em>
+            </li>
+          </ul>
+          <p class="ia-foot-note">分支点为自动排版补出（快照中没有网关类型），不表示"二选一"；跨泳道交接为虚线。点任务查看传播链。</p>
+        </div>
+      </div>
+    </transition>
 
     <ImpactReport
       v-if="showReport && toolResult"
@@ -290,6 +344,17 @@ import { DATASETS } from './impact/service.js';
 import { createProviderFromEnv } from './impact/providers.js';
 import { createClientGraph } from './impact/client.js';
 import ImpactReport from './ImpactReport.vue';
+import { KIND_META, ACTION_META, OBJECT_META } from './impact/semantics.js';
+
+const LEGEND_KINDS = ['domain', 'stream', 'activity', 'task', 'step', 'role', 'event', 'entity', 'product', 'view'].map(key => ({ key, ...KIND_META[key] }));
+LEGEND_KINDS.find(k => k.key === 'entity').label = '实体（每层一个属性）';
+const LEGEND_ACTIONS = Object.entries(ACTION_META).map(([key, v]) => ({ key, ...v }));
+const LEGEND_OBJECTS = Object.entries(OBJECT_META).map(([key, v]) => ({ key, ...v }));
+const LAYOUTS = [
+  { key: 'free', label: '自由' },
+  { key: 'radial', label: '按跳数' },
+  { key: 'pipeline', label: '按业务阶段' }
+];
 
 // 界面只通过 provider 取数据（设计文档 09 §6）：本地模式在浏览器里计算，远程模式调用接口，两者返回相同的 JSON
 const provider = createProviderFromEnv();
@@ -318,6 +383,20 @@ const cascade = ref(true);
 const epsilon = ref(0.1);
 const depth = ref(2);
 const radial = ref(true);
+const semantic = ref(true);
+const pipeline = ref(false);
+const layout = ref('radial');
+const legendOpen = ref(false);
+const boardDetail = ref(null);
+const layoutNote = computed(() => ({
+  free: '力导向：位置没有业务含义，只表示连接疏密',
+  radial: '同心环 = 传播跳数（距离变更源几跳）',
+  pipeline: '横向 = 业务阶段（不是传播距离，也不是执行顺序）· 流程图展开为看板，点看板看详情'
+}[layout.value]));
+watch(layout, l => {
+  radial.value = l === 'radial';
+  pipeline.value = l === 'pipeline';
+});
 const focusId = ref(null);
 const evFilter = ref('all');
 const showAttrs = ref(false);
@@ -553,7 +632,9 @@ async function runAnalysis(sourceId, opts = {}) {
   if (focusId.value && !r.hop.has(focusId.value)) focusId.value = null;
   sceneInfo.value = { ...sceneView.view, truncated: resp.subgraph.truncated };
   showView(sceneView);
-  scene.setAnalysis(sceneResult, { radial: radial.value, ...opts });
+  // full：完整清单结果，看板和表格板按它判定，避免与清单出现两种答案；
+  // listComplete：清单是否包含全部受影响对象，决定"不在结果里"能否说成"未波及"
+  scene.setAnalysis(sceneResult, { radial: radial.value, ...opts, full: r, listComplete: resp.itemsTotal <= resp.items.length });
   if (focusId.value) scene.setFocus(r.steps.get(focusId.value) || []);
   // 变更源不在客户端已知节点中时（例如从排行直接选择），拿到资料后再补上默认属性；会触发一次重新分析
   if (attr.value == null && mode.value === 'impact' && currentChange.value.needsAttr) {
@@ -566,6 +647,11 @@ function showOverview() {
   sceneInfo.value = { ...v.view, truncated: 0 };
   showView(v);
 }
+function focusFromBoard(id) {
+  boardDetail.value = null;
+  if (result.value?.hop.has(id)) setFocus(id);
+}
+
 function analyze(id, dto) {
   if (dto) store.addNodes([dto]);
   query.value = '';
@@ -609,6 +695,8 @@ watch([mode, changeType, attr, cascade, epsilon, depth], () => {
   if (result.value) runAnalysis(result.value.sourceId, { refit: true });
 });
 watch(radial, v => scene.setRadial(v));
+watch(semantic, v => scene.setSemantic(v));
+watch(pipeline, v => scene.setPipeline(v));
 watch(dataset, loadDataset);
 
 let loadSeq = 0;
@@ -646,7 +734,8 @@ function onKey(e) {
     e.preventDefault();
     searchEl.value?.focus();
   } else if (e.key === 'Escape' && document.activeElement !== searchEl.value) {
-    if (focusId.value) setFocus(null);
+    if (boardDetail.value) boardDetail.value = null;
+    else if (focusId.value) setFocus(null);
     else if (result.value) clearAnalysis();
   }
 }
@@ -659,6 +748,11 @@ function onResize() {
 onMounted(() => {
   scene = createImpactScene(stageEl.value, {
     onNodeClick(n) {
+      // 流程看板：打开正视详情（完整任务名 + 判定），不直接改变分析对象
+      if (n.__vis?.mode === 'board') {
+        boardDetail.value = scene.getBoardDetail(n.id);
+        return;
+      }
       const r = result.value;
       if (r && r.hop.has(n.id) && n.id !== r.sourceId) setFocus(focusId.value === n.id ? null : n.id);
       else if (!r || n.id !== r.sourceId) analyze(n.id);
@@ -667,6 +761,8 @@ onMounted(() => {
       if (focusId.value) setFocus(null);
     }
   });
+  scene.setSemantic(semantic.value);
+  scene.setPipeline(pipeline.value);
   if (import.meta.env.DEV) window.__iaScene = scene;
   window.addEventListener('keydown', onKey);
   window.addEventListener('resize', onResize);
@@ -912,6 +1008,47 @@ code { font: 11px ui-monospace, Menlo, monospace; color: #c4cbff; background: rg
 .ia-legend-items em.proven { background: #facc15; box-shadow: 0 0 6px #facc15; }
 .ia-legend-items em.reach { border: 1.5px dashed #facc15; }
 .ia-legend-items em.dim { background: #1b2340; border: 1px solid #36406a; }
+:deep(.ia-field-label) { color: #fff6d8; font: 12px/1.35 "PingFang SC", sans-serif; background: rgba(40, 30, 10, 0.82); border: 1px solid rgba(255, 233, 168, 0.55); padding: 2px 8px; border-radius: 6px; white-space: nowrap; pointer-events: none; }
+:deep(.ia-field-label b) { color: #ffe9a8; }
+:deep(.ia-more-label) { color: #9aa6d6; font: 11px/1.2 "PingFang SC", sans-serif; white-space: nowrap; pointer-events: none; }
+:deep(.ia-board-short) { display: none; }
+:deep(.far .ia-board-short) { display: inline; }
+:deep(.far .ia-board-full) { display: none; }
+:deep(.ia-board-count) { font-size: 11px; color: #c7d0ff; font-weight: normal; }
+.ia-seg-layout { flex: 1; }
+.ia-layout-note { margin: 4px 0 0; color: #7d8bc4; font-size: 11px; line-height: 1.45; }
+.ia-legend.focus { bottom: auto; top: 72px; }
+.ia-legend-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; color: #c7d0ff; }
+.ia-legend-more { margin-left: auto; border: 0; background: none; color: #8b9cff; cursor: pointer; font-size: 11px; padding: 0; }
+.ia-legend-idle i { background: linear-gradient(90deg, #3b4fd8, #9fb0ff) !important; box-shadow: none !important; }
+.ia-legend-sem i { font-style: normal; color: #6f7bb0; margin-right: 2px; }
+.ia-legend-items em.blk { border-radius: 2px; width: 12px; height: 8px; }
+.ia-legend-items em.blk.proven { background: rgba(255, 140, 60, 0.35); border: 1.5px solid #ff8c3c; }
+.ia-legend-items em.blk.reach { border: 1.5px solid #ff8c3c; }
+.ia-legend-items em.blk.related { background: rgba(167, 139, 250, 0.2); border: 1.5px solid #a78bfa; }
+.ia-legend-items em.blk.unloaded { border: 1.5px solid #8b93b8; }
+.ia-board-detail { position: absolute; inset: 0; background: rgba(3, 5, 12, 0.6); z-index: 20; display: flex; align-items: center; justify-content: center; padding: 24px 400px 24px 24px; }
+.ia-board-card { background: var(--glass); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; backdrop-filter: blur(16px); max-width: 100%; max-height: 100%; overflow: auto; }
+.ia-board-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; color: #e6ebff; }
+.ia-board-head .ia-icon-btn { margin-left: auto; }
+.ia-board-auto { color: #facc15; font-size: 11px; border: 1px solid rgba(250, 204, 21, 0.5); border-radius: 999px; padding: 1px 8px; }
+.ia-board-card img { display: block; width: 100%; border-radius: 8px; }
+.ia-board-tasks { list-style: none; margin: 10px 0 4px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px; }
+.ia-board-tasks li { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 8px; background: rgba(255, 255, 255, 0.04); font-size: 12px; color: #d7ddff; cursor: pointer; }
+.ia-board-tasks li i { width: 10px; height: 10px; border-radius: 2px; flex: none; border: 1.5px solid #4a5280; }
+.ia-board-tasks li span { flex: 1; }
+.ia-board-tasks li em { font-style: normal; font-size: 11px; color: #9aa6d6; }
+.ia-board-tasks li.proven i { background: rgba(255, 140, 60, 0.4); border-color: #ff8c3c; }
+.ia-board-tasks li.reach i { border-color: #ff8c3c; }
+.ia-board-tasks li.related i { background: rgba(167, 139, 250, 0.3); border-color: #a78bfa; }
+.ia-board-tasks li.unloaded i, .ia-board-tasks li.unmapped i { border-color: #8b93b8; border-style: dashed; }
+@media (max-width: 820px) { .ia-board-detail { padding: 16px; } }
+.ia-rule-field { display: block; margin-top: 2px; color: #ffe9a8; font-size: 11px; }
+.ia-legend-sem {display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 7px; max-width: 360px; color: #9aa6d6; }
+.ia-legend-sem b { display: inline-block; width: 14px; text-align: center; margin-right: 3px; color: #c7d0ff; font-weight: normal; }
+:deep(.ia-stage-label) { color: #c7d0ff; font: 600 13px/1.2 "PingFang SC", sans-serif; background: rgba(20, 28, 70, 0.75); border: 1px solid rgba(120, 145, 255, 0.4); padding: 3px 10px; border-radius: 999px; white-space: nowrap; pointer-events: none; }
+:deep(.ia-stage-label.side) { color: #9aa0b8; background: rgba(30, 32, 44, 0.75); border-style: dashed; border-color: rgba(154, 160, 184, 0.45); }
+:deep(.ia-layer-label) { color: #7d8bc4; font: 12px/1.2 "PingFang SC", sans-serif; white-space: nowrap; transform: translateX(-100%); pointer-events: none; }
 .ia-keys { margin-top: 6px; color: #5d6896; font-size: 10.5px; }
 
 .ia-loading, .ia-error { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 12px 18px; border-radius: 12px; background: var(--glass); border: 1px solid var(--line); display: flex; gap: 10px; align-items: center; }

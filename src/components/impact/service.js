@@ -57,7 +57,7 @@ function stepDto(s) {
   return {
     from: s.from, to: s.to, kind: s.kind, via: s.via ?? null,
     linkIds: (s.links || [s.link]).filter(Boolean).map(l => l.lid),
-    rule: s.rule, k: s.k, stateFrom: s.stateFrom, stateTo: s.stateTo
+    rule: s.rule, k: s.k, stateFrom: s.stateFrom, stateTo: s.stateTo, attrFrom: s.attrFrom ?? null, attrTo: s.attrTo ?? null
   };
 }
 function itemDto(r, g, id) {

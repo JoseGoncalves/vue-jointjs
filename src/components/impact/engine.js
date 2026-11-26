@@ -310,7 +310,7 @@ export function analyzeImpact(g, sourceId, { changeType = 'ALTER_KEY', attr = nu
       if (old && (old.s > s || (old.s === s && (old.proven || !proven) && old.hop <= cur.hop + 1))) continue;
       const nx = {
         s, node: nb.to, state: { type: r.type, attr: r.attr }, proven, prev: cur, hop: cur.hop + 1,
-        step: { from: cur.node, to: nb.to, kind: nb.kind, via: nb.via, links: nb.links, link: nb.links[0], rule: r.rule, k: r.k, stateFrom: cur.state.type, stateTo: r.type }
+        step: { from: cur.node, to: nb.to, kind: nb.kind, via: nb.via, links: nb.links, link: nb.links[0], rule: r.rule, k: r.k, stateFrom: cur.state.type, stateTo: r.type, attrFrom: cur.state.attr ?? null, attrTo: r.attr ?? null }
       };
       best.set(k2, nx);
       heap.push(nx);
@@ -430,7 +430,9 @@ export function toToolResult(g, res, ctx = {}) {
       steps: steps.map(s => ({
         from: g.byId.get(s.from).name, to: g.byId.get(s.to).name,
         edge: s.kind === 'ASSOC' ? 'ASSOCIATION' : { VIEW: 'VIEW', FLOW: 'FLOW' }[s.link?.kind] || (s.kind === 'UP' ? 'ROLL_UP' : 'FK_REF'),
-        via: s.via || s.link?.field || undefined, rule: s.rule, k: s.k, change: `${s.stateFrom}→${s.stateTo}`
+        via: s.via || s.link?.field || undefined, rule: s.rule, k: s.k, change: `${s.stateFrom}→${s.stateTo}`,
+        // 逐跳字段：出发时变更落在哪个字段、到达时落在哪个字段（未知为 undefined）
+        fieldFrom: s.attrFrom || undefined, fieldTo: s.attrTo || undefined
       }))
     });
   }
