@@ -1,5 +1,5 @@
 <template>
-  <div class="ia-root">
+  <div class="ia-root" :class="{ study: theme === 'study' }">
     <div ref="stageEl" class="ia-stage"></div>
 
     <!-- 顶栏 -->
@@ -41,6 +41,10 @@
       </div>
 
       <div class="ia-top-right">
+        <!-- 查看模式：演示（深色发光，适合讲解）/ 研读（浅色、无辉光与流动粒子，适合长时间阅读）；快捷键 T -->
+        <button class="ia-ghost-btn ia-theme-btn" :title="theme === 'study' ? '切换到演示模式（深色、发光、动效）· T' : '切换到研读模式（浅色、无发光，适合长时间阅读）· T'" @click="toggleTheme">
+          {{ theme === 'study' ? '☾ 演示模式' : '☀ 研读模式' }}
+        </button>
         <select v-model="dataset" class="ia-select" title="切换数据集">
           <option v-for="d in DATASETS" :key="d.file" :value="d.file">{{ d.label }}</option>
         </select>
@@ -386,6 +390,26 @@ const radial = ref(true);
 const semantic = ref(true);
 const pipeline = ref(false);
 const layout = ref('radial');
+// 查看模式记在本机浏览器里（只是个人偏好，读写失败时退回演示模式）
+function loadTheme() {
+  try {
+    return localStorage.getItem('ia-theme') === 'study' ? 'study' : 'show';
+  } catch {
+    return 'show';
+  }
+}
+const theme = ref(loadTheme());
+function toggleTheme() {
+  theme.value = theme.value === 'study' ? 'show' : 'study';
+}
+watch(theme, v => {
+  scene?.setTheme(v);
+  try {
+    localStorage.setItem('ia-theme', v);
+  } catch {
+    /* 隐私模式等情况下无法保存，不影响使用 */
+  }
+});
 const legendOpen = ref(false);
 const boardDetail = ref(null);
 const layoutNote = computed(() => ({
@@ -730,7 +754,10 @@ async function loadDataset() {
 }
 
 function onKey(e) {
-  if (e.key === '/' && document.activeElement !== searchEl.value) {
+  const typing = ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName);
+  if ((e.key === 't' || e.key === 'T') && !typing && !e.metaKey && !e.ctrlKey && !e.altKey) {
+    toggleTheme();
+  } else if (e.key === '/' && document.activeElement !== searchEl.value) {
     e.preventDefault();
     searchEl.value?.focus();
   } else if (e.key === 'Escape' && document.activeElement !== searchEl.value) {
@@ -761,6 +788,7 @@ onMounted(() => {
       if (focusId.value) setFocus(null);
     }
   });
+  scene.setTheme(theme.value);
   scene.setSemantic(semantic.value);
   scene.setPipeline(pipeline.value);
   if (import.meta.env.DEV) window.__iaScene = scene;
@@ -800,6 +828,21 @@ onBeforeUnmount(() => {
 .ia-node-label.src.on-path { background: #ff3366; color: #fff; }
 .ia-node-label.faded, .ia-node-label.dim { opacity: 0.6; }
 @keyframes ia-label-in { from { opacity: 0; } to { opacity: 1; } }
+/* 研读模式：浅底深字、稍大字号、去掉发光阴影 */
+.ia-root.study .ia-node-label { color: #1e2433; background: rgba(255, 255, 255, 0.92); border-color: rgba(40, 52, 100, 0.18); font-size: 12px; }
+.ia-root.study .ia-node-label.src { background: #e11d48; border-color: #be123c; color: #fff; box-shadow: none; }
+.ia-root.study .ia-node-label.high { color: #9f1239; border-color: rgba(225, 29, 72, 0.5); }
+.ia-root.study .ia-node-label.mid { color: #92400e; border-color: rgba(217, 119, 6, 0.5); }
+.ia-root.study .ia-node-label.low { color: #155e75; border-color: rgba(8, 145, 178, 0.45); }
+.ia-root.study .ia-node-label.reach { background: rgba(255, 255, 255, 0.78); }
+.ia-root.study .ia-node-label.rel { color: #5b21b6; border-color: rgba(124, 58, 237, 0.4); }
+.ia-root.study .ia-node-label.on-path { background: #1e2433; color: #fff; }
+.ia-root.study .ia-node-label.src.on-path { background: #e11d48; }
+.ia-root.study .ia-ring-label { color: rgba(40, 52, 100, 0.8); background: rgba(255, 255, 255, 0.85); }
+.ia-root.study .ia-tip { color: #1e2433; background: rgba(255, 255, 255, 0.98); border-color: rgba(40, 52, 100, 0.18); box-shadow: 0 8px 24px rgba(30, 40, 80, 0.15); }
+.ia-root.study .ia-tip b { color: #111827; }
+.ia-root.study .ia-tip-sub { color: #5a6378; }
+.ia-root.study .ia-tip-tag { background: #d5dae8; color: #1e2433; }
 .ia-ring-label {
   font: 600 10px/1 -apple-system, 'PingFang SC', sans-serif;
   color: rgba(220, 228, 255, 0.7);
@@ -1043,6 +1086,60 @@ code { font: 11px ui-monospace, Menlo, monospace; color: #c4cbff; background: rg
 .ia-board-tasks li.related i { background: rgba(167, 139, 250, 0.3); border-color: #a78bfa; }
 .ia-board-tasks li.unloaded i, .ia-board-tasks li.unmapped i { border-color: #8b93b8; border-style: dashed; }
 @media (max-width: 820px) { .ia-board-detail { padding: 16px; } }
+/* ───── 研读模式（浅色）───── */
+.ia-root.study {
+  --bg: #eef0f4;
+  --glass: rgba(255, 255, 255, 0.9);
+  --line: rgba(40, 52, 100, 0.14);
+  --text: #1e2433;
+  --muted: #5a6378;
+  --accent: #4f5bd5;
+  --hot: #e11d48;
+  background: #eef0f4;
+}
+.ia-root.study .ia-card, .ia-root.study .ia-chain, .ia-root.study .ia-legend, .ia-root.study .ia-board-card { box-shadow: 0 6px 24px rgba(30, 40, 80, 0.08); backdrop-filter: none; }
+.ia-root.study code { color: #3b48a8; background: rgba(79, 91, 213, 0.08); }
+.ia-root.study .ia-sug { background: rgba(255, 255, 255, 0.98); box-shadow: 0 12px 30px rgba(30, 40, 80, 0.15); }
+.ia-root.study .ia-sug :deep(mark) { color: #b45309; }
+.ia-root.study .ia-switch { background: #cfd4e4; }
+.ia-root.study .ia-switch.on { background: #6d5ce8; }
+.ia-root.study .ia-list-hop { background: rgba(255, 255, 255, 0.97); }
+.ia-root.study .ia-ghost-btn { background: rgba(79, 91, 213, 0.06); }
+.ia-root.study .ia-attrs .pk { color: #92400e; border-color: rgba(180, 83, 9, 0.5); }
+.ia-root.study .ia-warn { color: #b45309; }
+.ia-root.study .ia-chips button.on { color: #1e2433; background: rgba(79, 91, 213, 0.14); }
+.ia-root.study .ia-risk.high { color: #be123c; background: rgba(225, 29, 72, 0.1); }
+.ia-root.study .ia-risk.mid { color: #92400e; background: rgba(217, 119, 6, 0.12); }
+.ia-root.study .ia-ev.PROVEN { color: #9f1239; background: rgba(225, 29, 72, 0.1); border-color: #e11d48; }
+.ia-root.study .ia-ev.REACHABLE { color: #92400e; border-color: #d97706; }
+.ia-root.study .ia-error { color: #be123c; }
+.ia-root.study .ia-legend-head, .ia-root.study .ia-board-head { color: var(--text); }
+.ia-root.study .ia-legend-sem, .ia-root.study .ia-board-tasks li em, .ia-root.study .ia-layout-note { color: var(--muted); }
+.ia-root.study .ia-legend-sem b { color: var(--text); }
+.ia-root.study .ia-legend-bar i { background: linear-gradient(90deg, rgb(8, 145, 178), rgb(217, 119, 6) 45%, rgb(225, 29, 72)); box-shadow: none; }
+.ia-root.study .ia-legend-idle i { background: linear-gradient(90deg, #9aa5dc, #34428f) !important; }
+.ia-root.study .ia-legend-items em.src { background: #111827; box-shadow: 0 0 0 2px #e11d48; }
+.ia-root.study .ia-legend-items em.proven { background: #d97706; box-shadow: none; }
+.ia-root.study .ia-legend-items em.reach { border-color: #d97706; }
+.ia-root.study .ia-legend-items em.dim { background: #c3c9d8; border-color: #a3abc0; }
+.ia-root.study .ia-legend-items em.blk.proven { background: rgba(217, 119, 6, 0.25); border-color: #d97706; }
+.ia-root.study .ia-legend-items em.blk.reach { border-color: #d97706; }
+.ia-root.study .ia-legend-items em.blk.related { background: rgba(124, 58, 237, 0.15); border-color: #7c3aed; }
+.ia-root.study .ia-legend-items em.blk.unloaded { border-color: #6b7280; }
+.ia-root.study .ia-board-detail { background: rgba(225, 229, 238, 0.7); }
+.ia-root.study .ia-board-auto { color: #b45309; border-color: rgba(180, 83, 9, 0.45); }
+.ia-root.study .ia-board-tasks li { background: rgba(30, 40, 80, 0.04); color: var(--text); }
+.ia-root.study .ia-board-tasks li.proven i { background: rgba(217, 119, 6, 0.3); border-color: #d97706; }
+.ia-root.study .ia-board-tasks li.reach i { border-color: #d97706; }
+.ia-root.study .ia-rule-field { color: #92400e; }
+.ia-root.study :deep(.ia-stage-label) { color: #2b3360; background: rgba(255, 255, 255, 0.94); border-color: rgba(60, 72, 140, 0.35); }
+.ia-root.study :deep(.ia-stage-label.side) { color: #6b7280; background: rgba(246, 246, 249, 0.94); border-color: rgba(107, 114, 128, 0.45); }
+.ia-root.study :deep(.ia-layer-label) { color: #5a6378; }
+.ia-root.study :deep(.ia-field-label) { color: #3b2a05; background: #fff7e0; border-color: #e0b85a; }
+.ia-root.study :deep(.ia-field-label b) { color: #92400e; }
+.ia-root.study :deep(.ia-more-label) { color: #6b7280; }
+.ia-root.study :deep(.ia-board-count) { color: #4b5578; }
+.ia-theme-btn { cursor: pointer; }
 .ia-rule-field { display: block; margin-top: 2px; color: #ffe9a8; font-size: 11px; }
 .ia-legend-sem {display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 7px; max-width: 360px; color: #9aa6d6; }
 .ia-legend-sem b { display: inline-block; width: 14px; text-align: center; margin-right: 3px; color: #c7d0ff; font-weight: normal; }

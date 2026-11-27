@@ -36,6 +36,29 @@ function heatColor(t) {
   if (!colorCache.has(key)) colorCache.set(key, new THREE.Color(`rgb(${heatRGB(key / 100).join(',')})`));
   return colorCache.get(key);
 }
+// 两种查看模式：演示（深色 + 辉光 + 动效，适合讲解）与研读（浅色纸面、无辉光与流动粒子，适合长时间阅读核对）
+const THEMES = {
+  show: {
+    bg: '#05070d', heat: [[0, [34, 211, 238]], [0.45, [250, 204, 21]], [1, [255, 51, 102]]],
+    src: '#ffffff', dim: '#1b2340', neighbor: '#a78bfa', idleLow: '#3b4fd8', idleHigh: '#9fb0ff', unloaded: '#8b93b8',
+    edgeTint: '#ffffff', edgeK: 0.45, emissive: 0.35, hiTint: '#ffffff', hiK: 0.55,
+    focusLink: '#ffffff', idleLink: 'rgba(120,145,255,0.20)', hiddenLink: 'rgba(70,82,130,0.06)',
+    strips: ['#121a3c', '#1a2550', '#161722'], stripOp: 0.55, arrow: 0x6f7fd8,
+    bloom: true, glow: true, motion: true
+  },
+  study: {
+    // 背景用浅灰而不是纯白，降低眩光；色阶加深，保证在浅底上的对比度
+    bg: '#eef0f4', heat: [[0, [8, 145, 178]], [0.45, [217, 119, 6]], [1, [225, 29, 72]]],
+    src: '#111827', dim: '#c3c9d8', neighbor: '#7c3aed', idleLow: '#9aa5dc', idleHigh: '#34428f', unloaded: '#6b7280',
+    edgeTint: '#0f172a', edgeK: 0.35, emissive: 0.12, hiTint: '#0f172a', hiK: 0.12,
+    focusLink: '#111827', idleLink: 'rgba(52,66,143,0.22)', hiddenLink: 'rgba(52,66,143,0.07)',
+    strips: ['#e3e7f0', '#d9dfeb', '#e9e9ee'], stripOp: 0.9, arrow: 0x8a94b8,
+    bloom: false, glow: false, motion: false
+  }
+};
+let T = THEMES.show;
+const EDGE_TINT = new THREE.Color(T.edgeTint);
+const HI_TINT = new THREE.Color(T.hiTint);
 const SRC_COLOR = new THREE.Color('#ffffff');
 const DIM_COLOR = new THREE.Color('#1b2340');
 const NEIGHBOR_COLOR = new THREE.Color('#a78bfa');
@@ -141,8 +164,28 @@ export function boardSize(L) {
   const s = boardScale(L);
   return { w: L.bounds.w * s, d: L.bounds.h * s };
 }
+// 看板配色：演示（深色发光）与研读（浅色纸面）两套
+const BOARD_PAL = {
+  show: {
+    bg: 'rgba(10,16,40,0.92)', laneA: 'rgba(60,80,160,0.06)', laneB: 'rgba(60,80,160,0.16)', laneLine: 'rgba(120,145,255,0.35)',
+    laneText: 'rgba(160,178,255,0.9)', divider: 'rgba(120,145,255,0.55)', link: 'rgba(190,205,255,0.75)', handoff: 'rgba(250,204,21,0.75)',
+    taskFill: 'rgba(40,58,140,0.85)', taskLine: 'rgba(160,178,255,0.9)', taskText: '#e6ebff', branch: 'rgba(190,205,255,0.85)',
+    gw: '#facc15', gwFill: 'rgba(250,204,21,0.25)', start: '#34d399', startFill: 'rgba(52,211,153,0.35)', end: '#ff4d7d', endFill: 'rgba(255,77,125,0.35)',
+    tag: '#facc15', tagFill: 'rgba(250,204,21,0.18)'
+  },
+  study: {
+    bg: 'rgba(255,255,255,0.97)', laneA: 'rgba(60,72,120,0.03)', laneB: 'rgba(60,72,120,0.07)', laneLine: 'rgba(60,72,120,0.22)',
+    laneText: '#3b4566', divider: 'rgba(60,72,120,0.35)', link: 'rgba(55,65,95,0.8)', handoff: 'rgba(180,83,9,0.85)',
+    taskFill: '#eef1fb', taskLine: '#5a67b8', taskText: '#1c2240', branch: 'rgba(55,65,95,0.8)',
+    gw: '#b45309', gwFill: 'rgba(217,119,6,0.15)', start: '#059669', startFill: 'rgba(5,150,105,0.15)', end: '#be123c', endFill: 'rgba(190,18,60,0.12)',
+    tag: '#b45309', tagFill: 'rgba(217,119,6,0.12)'
+  }
+};
+let boardPal = BOARD_PAL.show;
+
 // 把整张流程图画进一张贴图：泳道、角色名、连线、事件、网关、任务框与名称
 function drawBoardTexture(L) {
+  const P = boardPal;
   // 贴图分辨率：看板宽 190 单位，拉近时文字仍要清晰
   const k = Math.min(2.5, 3072 / L.bounds.w);
   const W = Math.ceil(L.bounds.w * k), H = Math.ceil(L.bounds.h * k);
@@ -151,20 +194,20 @@ function drawBoardTexture(L) {
   c.height = H;
   const g = c.getContext('2d');
   g.scale(k, k);
-  g.fillStyle = 'rgba(10,16,40,0.92)';
+  g.fillStyle = P.bg;
   g.fillRect(0, 0, L.bounds.w, L.bounds.h);
   L.lanes.forEach((ln, i) => {
-    g.fillStyle = i % 2 ? 'rgba(60,80,160,0.16)' : 'rgba(60,80,160,0.06)';
+    g.fillStyle = i % 2 ? P.laneB : P.laneA;
     g.fillRect(ln.x, ln.y, ln.w, ln.h);
-    g.strokeStyle = 'rgba(120,145,255,0.35)';
+    g.strokeStyle = P.laneLine;
     g.lineWidth = 1;
     g.strokeRect(ln.x + 0.5, ln.y + 0.5, ln.w - 1, ln.h - 1);
-    g.fillStyle = 'rgba(160,178,255,0.9)';
+    g.fillStyle = P.laneText;
     g.font = '600 13px "PingFang SC","Microsoft YaHei",sans-serif';
     g.textBaseline = 'middle';
     wrapText(g, ln.name, 42, ln.y + ln.h / 2, 76, 15);
   });
-  g.strokeStyle = 'rgba(120,145,255,0.55)';
+  g.strokeStyle = P.divider;
   g.beginPath();
   g.moveTo(84, 0);
   g.lineTo(84, L.bounds.h);
@@ -174,7 +217,7 @@ function drawBoardTexture(L) {
     const a = L.vertices[l.from], b = L.vertices[l.to];
     const [ax, ay] = ctr(a), [bx, by] = ctr(b);
     const sx = ax + a.w / 2, ex = bx - b.w / 2;
-    g.strokeStyle = l.kind === 'handoff' ? 'rgba(250,204,21,0.75)' : 'rgba(190,205,255,0.75)';
+    g.strokeStyle = l.kind === 'handoff' ? P.handoff : P.link;
     g.setLineDash(l.kind === 'handoff' ? [5, 4] : []);
     g.lineWidth = 1.6;
     g.beginPath();
@@ -197,10 +240,10 @@ function drawBoardTexture(L) {
     if (v.kind === 'event') {
       g.beginPath();
       g.arc(cx, cy, v.w / 2, 0, Math.PI * 2);
-      g.fillStyle = v.sub === 'start' ? 'rgba(52,211,153,0.35)' : 'rgba(255,77,125,0.35)';
+      g.fillStyle = v.sub === 'start' ? P.startFill : P.endFill;
       g.fill();
       g.lineWidth = v.sub === 'end' ? 3 : 1.6;
-      g.strokeStyle = v.sub === 'start' ? '#34d399' : '#ff4d7d';
+      g.strokeStyle = v.sub === 'start' ? P.start : P.end;
       g.stroke();
     } else if (v.kind === 'gateway') {
       g.beginPath();
@@ -212,30 +255,30 @@ function drawBoardTexture(L) {
       if (v.sub === 'inferred') {
         // 自动版式补出的分支点：模型里没有网关类型，只画空心菱形，不画排他 ×
         g.setLineDash([3, 3]);
-        g.strokeStyle = 'rgba(190,205,255,0.85)';
+        g.strokeStyle = P.branch;
         g.lineWidth = 1.4;
         g.stroke();
         g.setLineDash([]);
       } else {
-        g.fillStyle = 'rgba(250,204,21,0.25)';
+        g.fillStyle = P.gwFill;
         g.fill();
-        g.strokeStyle = '#facc15';
+        g.strokeStyle = P.gw;
         g.lineWidth = 1.6;
         g.stroke();
-        g.fillStyle = '#facc15';
+        g.fillStyle = P.gw;
         g.font = 'bold 14px sans-serif';
         g.textAlign = 'center';
         g.fillText(v.sub === 'parallel' ? '+' : '×', cx, cy + 1);
         g.textAlign = 'left';
       }
     } else {
-      g.fillStyle = 'rgba(40,58,140,0.85)';
-      g.strokeStyle = 'rgba(160,178,255,0.9)';
+      g.fillStyle = P.taskFill;
+      g.strokeStyle = P.taskLine;
       g.lineWidth = 1.4;
       roundRect(g, v.x, v.y, v.w, v.h, 7);
       g.fill();
       g.stroke();
-      g.fillStyle = '#e6ebff';
+      g.fillStyle = P.taskText;
       g.font = '600 14px "PingFang SC","Microsoft YaHei",sans-serif';
       g.textAlign = 'center';
       wrapText(g, v.name, cx, cy, v.w - 8, 16);
@@ -247,9 +290,9 @@ function drawBoardTexture(L) {
     g.font = '600 12px "PingFang SC","Microsoft YaHei",sans-serif';
     const tag = '自动版式 · 非原图排版';
     const tw = g.measureText(tag).width + 16;
-    g.fillStyle = 'rgba(250,204,21,0.18)';
+    g.fillStyle = P.tagFill;
     g.fillRect(L.bounds.w - tw - 6, L.bounds.h - 24, tw, 18);
-    g.fillStyle = '#facc15';
+    g.fillStyle = P.tag;
     g.textBaseline = 'middle';
     g.fillText(tag, L.bounds.w - tw + 2, L.bounds.h - 15);
   }
@@ -365,7 +408,8 @@ export function createImpactScene(container, handlers) {
   const bloom = new UnrealBloomPass(new THREE.Vector2(container.clientWidth, container.clientHeight), 1.05, 0.55, 0.08);
   graph.postProcessingComposer().addPass(bloom);
 
-  // 星空背景
+  // 星空背景（研读模式隐藏）
+  let stars = null;
   {
     const N = 1800, pos = new Float32Array(N * 3);
     for (let i = 0; i < N; i++) {
@@ -375,7 +419,8 @@ export function createImpactScene(container, handlers) {
     }
     const geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-    scene.add(new THREE.Points(geo, new THREE.PointsMaterial({ color: '#7d8bc4', size: 1.6, sizeAttenuation: false, transparent: true, opacity: 0.55 })));
+    stars = new THREE.Points(geo, new THREE.PointsMaterial({ color: '#7d8bc4', size: 1.6, sizeAttenuation: false, transparent: true, opacity: 0.55 }));
+    scene.add(stars);
   }
 
   // 冲击波（3 道依次扩散的光环）
@@ -418,7 +463,7 @@ export function createImpactScene(container, handlers) {
     return halo;
   }
   function litMaterial(color) {
-    return new THREE.MeshLambertMaterial({ color: color.clone(), emissive: color.clone().multiplyScalar(0.35), transparent: true, opacity: 0.92 });
+    return new THREE.MeshLambertMaterial({ color: color.clone(), emissive: color.clone().multiplyScalar(T.emissive), transparent: true, opacity: 0.92 });
   }
 
   function buildNodeObject(n) {
@@ -703,7 +748,7 @@ export function createImpactScene(container, handlers) {
       v.fieldInfo = !!info;
     }
     if (v.hiFor) {
-      v.hiMat.color.copy(v.color).lerp(WHITE, 0.55);
+      v.hiMat.color.copy(v.color).lerp(HI_TINT, T.hiK);
       v.hiMat.opacity = Math.min(1, v.opacity + 0.1);
     }
     // 标注位置跟随缩放：放在命中层右侧；没有命中层时放在表格板顶端
@@ -731,17 +776,17 @@ export function createImpactScene(container, handlers) {
       const mats = v.mode === 'slab' ? [v.mat, v.keyMat] : [v.sphere.material];
       for (const m of mats) {
         m.color.copy(v.color);
-        m.emissive.copy(v.color).multiplyScalar(0.35);
+        m.emissive.copy(v.color).multiplyScalar(T.emissive);
         m.opacity = v.opacity;
       }
       if (v.mode === 'slab') {
         updateSlabHighlight(v, now);
         v.keyMat.color.lerp(KEY_TINT, 0.55);
         v.keyMat.emissive.copy(v.keyMat.color).multiplyScalar(0.4);
-        v.edgeMat.color.copy(v.color).lerp(WHITE, 0.45);
+        v.edgeMat.color.copy(v.color).lerp(EDGE_TINT, T.edgeK);
         v.edgeMat.opacity = v.opacity;
       } else if (v.edges) {
-        v.edges.material.color.copy(v.color).lerp(WHITE, 0.45);
+        v.edges.material.color.copy(v.color).lerp(EDGE_TINT, T.edgeK);
         v.edges.material.opacity = v.opacity;
       }
       v.sphere.scale.setScalar(sc);
@@ -784,6 +829,8 @@ export function createImpactScene(container, handlers) {
       }
     }
     if (v.halo) {
+      // 光晕是叠加混合，在浅色背景上只会发白，研读模式不显示
+      v.halo.visible = T.glow;
       v.halo.material.color.copy(v.color);
       v.halo.scale.setScalar(sc * v.haloK);
       v.halo.material.opacity = v.haloOp;
@@ -831,15 +878,15 @@ export function createImpactScene(container, handlers) {
     return now >= t0 + hop * HOP_MS - 40;
   }
   function linkColorFn(l) {
-    if (!res) return 'rgba(120,145,255,0.20)';
-    if (focusLinks.has(l)) return '#ffffff';
+    if (!res) return T.idleLink;
+    if (focusLinks.has(l)) return T.focusLink;
     const st = linkState.get(l);
     if (st && revealed(st.hop)) {
       if (res.mode === 'neighbor') return `rgba(167,139,250,${focusLinks.size ? 0.12 : 0.45})`;
       const a = (st.proven ? 0.75 : 0.32) * (focusLinks.size ? 0.22 : 1);
       return heatCss(st.score, a);
     }
-    return 'rgba(70,82,130,0.06)';
+    return T.hiddenLink;
   }
   function linkWidthFn(l) {
     if (focusLinks.has(l)) return 1.6;
@@ -877,6 +924,9 @@ export function createImpactScene(container, handlers) {
   }
   function updateParticles(now) {
     if (!particles) return;
+    // 流动粒子是叠加发光，研读模式隐藏（连线本身已按热度着色）
+    particles.visible = T.motion;
+    if (!T.motion) return;
     const pos = particles.geometry.attributes.position.array;
     const col = particles.geometry.attributes.color.array;
     const travel = HOP_MS * 1.5;
@@ -956,6 +1006,11 @@ export function createImpactScene(container, handlers) {
 
   // ---------- 冲击波 ----------
   function updateShock(now) {
+    // 研读模式不放冲击波：逐跳点亮已经表达了传播顺序
+    if (!T.motion) {
+      for (const sp of shockSprites) sp.visible = false;
+      return;
+    }
     const src = res && g.byId.get(res.sourceId);
     const reach = res ? Math.max(2, res.layers.length) * RING_GAP * 2.3 : 0;
     shockSprites.forEach((s, i) => {
@@ -1103,7 +1158,7 @@ export function createImpactScene(container, handlers) {
       // 生命周期阶段一条色带；横向分组（管理 / 待确认 / 未归类）用更暗的色带，并且不编号
       const strip = new THREE.Mesh(
         new THREE.PlaneGeometry(200, zM * 2),
-        new THREE.MeshBasicMaterial({ color: s.lifecycle ? (i % 2 ? '#1a2550' : '#121a3c') : '#161722', transparent: true, opacity: 0.55, side: THREE.DoubleSide, depthWrite: false })
+        new THREE.MeshBasicMaterial({ color: s.lifecycle ? T.strips[i % 2] : T.strips[2], transparent: true, opacity: T.stripOp, side: THREE.DoubleSide, depthWrite: false })
       );
       strip.rotation.x = -Math.PI / 2;
       strip.position.set(s.x, yBot, 0);
@@ -1115,7 +1170,7 @@ export function createImpactScene(container, handlers) {
     const life = info.stages.filter(s => s.lifecycle);
     for (let i = 0; i < life.length - 1; i++) {
       const x0 = life[i].x + 85, x1 = life[i + 1].x - 85;
-      const arrow = new THREE.ArrowHelper(new THREE.Vector3(1, 0, 0), new THREE.Vector3(x0, yBot + 0.5, zM), x1 - x0, 0x6f7fd8, 8, 5);
+      const arrow = new THREE.ArrowHelper(new THREE.Vector3(1, 0, 0), new THREE.Vector3(x0, yBot + 0.5, zM), x1 - x0, T.arrow, 8, 5);
       decorGroup.add(arrow);
     }
     for (const l of info.layers) decorLabel(l.label, 'ia-layer-label', info.bounds.xMin - 20, l.y, zM);
@@ -1240,11 +1295,38 @@ export function createImpactScene(container, handlers) {
       buildRings();
       graph.d3Force('radial', null);
       graph.graphData({ nodes: g.nodes, links: g.links });
-      controls.autoRotate = !userInteracted;
+      controls.autoRotate = !userInteracted && T.motion;
       if (pipeline) {
         applyLayout();
         pipelineCamera();
       }
+    },
+    /** 查看模式：'show' 演示（深色、辉光、动效）| 'study' 研读（浅色、无辉光与流动粒子、不自动旋转） */
+    setTheme(name) {
+      const next = THEMES[name] || THEMES.show;
+      if (next === T) return;
+      T = next;
+      boardPal = BOARD_PAL[name] || BOARD_PAL.show;
+      HEAT_STOPS.splice(0, HEAT_STOPS.length, ...T.heat);
+      colorCache.clear();
+      SRC_COLOR.set(T.src);
+      DIM_COLOR.set(T.dim);
+      NEIGHBOR_COLOR.set(T.neighbor);
+      IDLE_LOW.set(T.idleLow);
+      IDLE_HIGH.set(T.idleHigh);
+      UNLOADED_COLOR.set(T.unloaded);
+      EDGE_TINT.set(T.edgeTint);
+      HI_TINT.set(T.hiTint);
+      graph.backgroundColor(T.bg);
+      if (stars) stars.visible = T.glow;
+      bloom.enabled = T.bloom;
+      if (!T.motion) controls.autoRotate = false;
+      if (!g) return;
+      // 材质、看板贴图、空闲底色都在构建时确定：整体重建一次
+      rebuildObjects();
+      refreshLinks();
+      buildRings();
+      if (pipelineInfo) buildPipelineDecor(pipelineInfo);
     },
     /** 流程看板详情：正视大图 + 每个任务在本次分析中的判定（与清单同源） */
     getBoardDetail(id) {
@@ -1326,7 +1408,7 @@ export function createImpactScene(container, handlers) {
         pipeLabelIds = new Set();
       }
       t0 = opts.animate === false ? performance.now() - 1e5 : performance.now();
-      controls.autoRotate = !res && !userInteracted;
+      controls.autoRotate = !res && !userInteracted && T.motion;
       if (g) for (const n of g.nodes) refreshBoardTitle(n);
       markColumnTops();
       buildParticles();
