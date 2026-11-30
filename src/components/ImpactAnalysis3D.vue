@@ -99,10 +99,33 @@
         </div>
         <p class="ia-layout-note">{{ layoutNote }}</p>
         <div class="ia-row">
-          <label>按类型显示形状</label>
-          <span class="ia-row-note">类型 → 形状 · 动词/宾语 → 图标</span>
-          <button class="ia-switch" :class="{ on: semantic }" @click="semantic = !semantic"><i></i></button>
+          <label>节点样式</label>
+          <div class="ia-seg ia-seg-layout">
+            <button v-for="s in NODE_STYLES" :key="s.key" :class="{ on: nodeStyle === s.key }" :aria-pressed="nodeStyle === s.key" @click="nodeStyle = s.key">{{ s.label }}</button>
+          </div>
         </div>
+        <p class="ia-layout-note">{{ nodeStyleNote }}</p>
+        <div class="ia-row">
+          <label title="3D 场景最多渲染多少个节点；不影响计算结果、汇总数字和导出">场景节点数</label>
+          <select v-model="limitChoice" class="ia-select sm">
+            <option value="auto">自动（概览 {{ OVERVIEW_BUDGET }} · 分析 {{ FOCUS_BUDGET }}）</option>
+            <option v-for="n in LIMIT_PRESETS" :key="n" :value="n">最多 {{ n }} 个</option>
+            <option value="all">全部</option>
+            <option value="custom">自定义…</option>
+          </select>
+          <input
+            v-if="limitChoice === 'custom'"
+            :value="customLimit"
+            type="number"
+            :min="LIMIT_MIN"
+            :max="LIMIT_ALL"
+            step="10"
+            class="ia-num"
+            title="回车或移开焦点后生效"
+            @change="setCustomLimit"
+          />
+        </div>
+        <p class="ia-layout-note">{{ limitNote }}</p>
       </section>
 
       <!-- 概览 -->
@@ -235,6 +258,14 @@
       </template>
     </aside>
 
+    <!-- 视图缩放 -->
+    <nav v-if="g" class="ia-zoom" aria-label="视图缩放">
+      <button title="放大（+）" aria-label="放大" @click="zoomIn">＋</button>
+      <button title="缩小（-）" aria-label="缩小" @click="zoomOut">－</button>
+      <button :title="result ? '适应影响范围（0）' : '适应全部节点（0）'" aria-label="适应窗口" @click="zoomFit">⤢</button>
+      <button v-if="result" title="定位到变更源" aria-label="定位到变更源" @click="zoomSource">◎</button>
+    </nav>
+
     <!-- 传播链 -->
     <transition name="ia-fade">
       <div v-if="focusSteps.length" class="ia-chain">
@@ -273,7 +304,7 @@
     <div class="ia-legend" :class="{ focus: focusSteps.length }">
       <div class="ia-legend-head">
         <b>{{ result ? '影响图例' : '图例' }}</b>
-        <button v-if="semantic && !focusSteps.length" class="ia-legend-more" @click="legendOpen = !legendOpen">{{ legendOpen ? '收起' : '全部图例' }}</button>
+        <button v-if="semantic && !focusSteps.length && (withIcons || pipeline)" class="ia-legend-more" @click="legendOpen = !legendOpen">{{ legendOpen ? '收起' : '全部图例' }}</button>
       </div>
       <template v-if="result">
         <div class="ia-legend-bar"><span>影响度 低</span><i></i><span>高</span></div>
@@ -297,12 +328,12 @@
         <div v-if="legendOpen || !pipeline" class="ia-legend-sem">
           <span v-for="k in LEGEND_KINDS" :key="k.key"><b>{{ k.glyph }}</b>{{ k.label }}</span>
         </div>
-        <template v-if="legendOpen">
+        <template v-if="legendOpen && withIcons">
           <div class="ia-legend-sem"><i>动作</i><span v-for="a in LEGEND_ACTIONS" :key="a.key">{{ a.icon }}{{ a.label }}</span></div>
           <div class="ia-legend-sem"><i>对象（右下角标）</i><span v-for="o in LEGEND_OBJECTS" :key="o.key">{{ o.icon }}{{ o.label }}</span></div>
         </template>
       </template>
-      <div v-if="!focusSteps.length && !pipeline" class="ia-keys">拖拽旋转 · 滚轮缩放 · 右键平移 · Esc 返回</div>
+      <div v-if="!focusSteps.length && !pipeline" class="ia-keys">拖拽旋转 · 滚轮或 +/- 缩放 · 0 适应窗口 · 右键平移 · Esc 返回</div>
     </div>
 
     <!-- 流程看板正视详情：完整任务名 + 本次分析对每个任务的判定 -->
@@ -335,7 +366,7 @@
       @close="showReport = false"
     />
 
-    <div v-if="loading" class="ia-loading"><span></span>加载模型数据…</div>
+    <div v-if="loading || laying" class="ia-loading" role="status"><span></span>{{ loading ? '加载模型数据…' : '正在展开布局…' }}</div>
     <div v-if="error" class="ia-error">{{ error }}</div>
   </div>
 </template>
@@ -345,6 +376,7 @@ import { ref, shallowRef, computed, watch, onMounted, onBeforeUnmount } from 'vu
 import { CHANGE_TYPES, MODES, STATE_LABEL, EVIDENCE_LABEL, RISK_LABEL, INSTANCE_CHANGE_LABEL } from './impact/engine.js';
 import { createImpactScene, heatCss } from './impact/scene.js';
 import { DATASETS } from './impact/service.js';
+import { OVERVIEW_BUDGET, FOCUS_BUDGET } from './impact/focus.js';
 import { createProviderFromEnv } from './impact/providers.js';
 import { createClientGraph } from './impact/client.js';
 import ImpactReport from './ImpactReport.vue';
@@ -369,6 +401,10 @@ const EVIDENCE_FILTERS = [
   { key: 'PROVEN', label: '已证实' },
   { key: 'REACHABLE', label: '可达' }
 ];
+const LIMIT_PRESETS = [50, 100, 200, 500, 1000];
+const LIMIT_MIN = 10;
+const LIMIT_ALL = 100000; // "全部"：远大于任何数据集的节点数
+const ZOOM_STEP = 1.3;
 const TYPE_NAMES = { PROCESS_MODEL: '流程模型', PRODUCT_MODEL: '产品模型', ENTITY_MODEL: '实体模型', ERM_ENTITY: 'ERM 实体' };
 const KIND_LABEL = { DOWN: '外键 ↓', UP: '上卷 ↑', ASSOC: '关联' };
 
@@ -387,7 +423,24 @@ const cascade = ref(true);
 const epsilon = ref(0.1);
 const depth = ref(2);
 const radial = ref(true);
-const semantic = ref(true);
+// 节点样式是个人偏好：原始球形 / 按 TBox 类型区分形状 / 类型形状再叠加动作、对象图标
+const NODE_STYLES = [
+  { key: 'sphere', label: '原始球形', note: '发光球体，大小和颜色表示连接度；分析时颜色表示影响度，线框球表示待核对' },
+  { key: 'shape', label: '类型形状', note: '按节点所属的 TBox 类型区分形状，ERM 实体画成表格板' },
+  { key: 'icon', label: '形状 + 图标', note: '类型 → 形状，名称中的动词 / 宾语 → 图标' }
+];
+function loadNodeStyle() {
+  try {
+    const v = localStorage.getItem('ia-node-style');
+    return NODE_STYLES.some(s => s.key === v) ? v : 'icon';
+  } catch {
+    return 'icon';
+  }
+}
+const nodeStyle = ref(loadNodeStyle());
+const nodeStyleNote = computed(() => NODE_STYLES.find(s => s.key === nodeStyle.value).note);
+const semantic = computed(() => nodeStyle.value !== 'sphere');
+const withIcons = computed(() => nodeStyle.value === 'icon');
 const pipeline = ref(false);
 const layout = ref('radial');
 // 查看模式记在本机浏览器里（只是个人偏好，读写失败时退回演示模式）
@@ -421,6 +474,19 @@ watch(layout, l => {
   radial.value = l === 'radial';
   pipeline.value = l === 'pipeline';
 });
+// 场景节点数：auto 沿用默认预算（概览 / 分析各自一个值），手动选择时两种场景都用同一个上限
+const limitChoice = ref('auto');
+const customLimit = ref(200);
+const nodeLimit = computed(() => {
+  if (limitChoice.value === 'auto') return null;
+  if (limitChoice.value === 'all') return LIMIT_ALL;
+  return limitChoice.value === 'custom' ? customLimit.value : limitChoice.value;
+});
+function setCustomLimit(e) {
+  const n = Math.round(Number(e.target.value));
+  if (Number.isFinite(n) && n > 0) customLimit.value = Math.min(LIMIT_ALL, Math.max(LIMIT_MIN, n));
+  e.target.value = customLimit.value;
+}
 const focusId = ref(null);
 const evFilter = ref('all');
 const showAttrs = ref(false);
@@ -432,6 +498,8 @@ const suggestions = ref([]);
 const ranking = ref([]);
 const rankMeta = ref({ evaluated: 0, eligible: 0 });
 const loading = ref(false);
+// 数据到达后，力导向布局还要几秒才铺开；铺开并取景完毕才算加载完成
+const laying = ref(false);
 const error = ref('');
 let scene = null;
 let overviewIds = { nodes: [], links: [] };
@@ -502,6 +570,15 @@ const emptyHint = computed(() =>
     ? '在当前变更类型下，没有对象会影响它。'
     : '在当前变更类型和阈值下没有外溢影响。例如修改非标识属性不会经外键传播；可以试试"修改主键"或降低阈值。'
 );
+
+const limitNote = computed(() => {
+  const info = sceneInfo.value;
+  const rest = result.value && info.truncated ? `，另有 ${info.truncated} 个受影响对象仅在清单中` : '';
+  const heavy = info.shown > 500 ? ' · 节点较多，可能卡顿' : '';
+  // 分析时会补齐传播链上的中转节点，实际数量可能略多于上限
+  const chain = result.value && nodeLimit.value && info.shown > nodeLimit.value ? '（含补齐传播链的节点）' : '';
+  return `当前渲染 ${info.shown} 个节点${chain}${rest}${heavy}`;
+});
 
 // ---------- 搜索（接口） ----------
 let searchSeq = 0;
@@ -634,13 +711,15 @@ let analyzeSeq = 0;
 async function runAnalysis(sourceId, opts = {}) {
   const my = ++analyzeSeq;
   error.value = '';
+  laying.value = false;
   let resp;
   try {
     resp = await provider.analyze(dataset.value, {
       source: { id: sourceId },
       mode: mode.value,
       change: { type: changeType.value, attribute: attr.value },
-      params: { epsilon: epsilon.value, keyCascade: cascade.value, depth: depth.value }
+      params: { epsilon: epsilon.value, keyCascade: cascade.value, depth: depth.value },
+      budget: nodeLimit.value ? { sceneNodes: nodeLimit.value } : undefined
     });
   } catch (e) {
     if (my === analyzeSeq) error.value = `分析失败：${e.message}`;
@@ -670,6 +749,41 @@ function showOverview() {
   const v = store.view(overviewIds.nodes, overviewIds.links, g.value.truncated ? 'overview' : 'all', g.value.total.nodes);
   sceneInfo.value = { ...v.view, truncated: 0 };
   showView(v);
+}
+const overviewOpts = () => (nodeLimit.value ? { budget: nodeLimit.value } : {});
+function applyOverview(ov) {
+  store.addNodes(ov.nodes);
+  store.addLinks(ov.links);
+  overviewIds = { nodes: ov.nodes.map(n => n.id), links: ov.links.map(l => l.id) };
+}
+// 上限变化：重新取概览子图；分析中则同时按新上限重算场景
+let limitSeq = 0;
+async function reloadForLimit() {
+  if (!g.value) return;
+  const my = ++limitSeq;
+  const loadAtStart = loadSeq;
+  if (result.value) runAnalysis(result.value.sourceId, { refit: true });
+  try {
+    const ov = await provider.overview(dataset.value, overviewOpts());
+    if (my !== limitSeq || loadAtStart !== loadSeq) return;
+    applyOverview(ov);
+    g.value = { ...g.value, truncated: ov.truncated };
+    if (!result.value) showOverview();
+  } catch (e) {
+    if (my === limitSeq) error.value = `场景更新失败：${e.message}`;
+  }
+}
+function zoomIn() {
+  scene.zoomBy(1 / ZOOM_STEP);
+}
+function zoomOut() {
+  scene.zoomBy(ZOOM_STEP);
+}
+function zoomFit() {
+  scene.zoomFit();
+}
+function zoomSource() {
+  if (result.value) scene.flyTo(result.value.sourceId);
 }
 function focusFromBoard(id) {
   boardDetail.value = null;
@@ -719,8 +833,16 @@ watch([mode, changeType, attr, cascade, epsilon, depth], () => {
   if (result.value) runAnalysis(result.value.sourceId, { refit: true });
 });
 watch(radial, v => scene.setRadial(v));
-watch(semantic, v => scene.setSemantic(v));
+watch(nodeStyle, v => {
+  scene.setNodeStyle(v);
+  try {
+    localStorage.setItem('ia-node-style', v);
+  } catch {
+    /* 隐私模式等情况下无法保存，不影响使用 */
+  }
+});
 watch(pipeline, v => scene.setPipeline(v));
+watch(nodeLimit, reloadForLimit);
 watch(dataset, loadDataset);
 
 let loadSeq = 0;
@@ -728,15 +850,15 @@ async function loadDataset() {
   const my = ++loadSeq;
   analyzeSeq++;
   loading.value = true;
+  laying.value = false;
   error.value = '';
   try {
-    const ov = await provider.overview(dataset.value);
+    const limitAtStart = nodeLimit.value;
+    const ov = await provider.overview(dataset.value, overviewOpts());
     if (my !== loadSeq) return;
     if (ov.abox && !INSTANCE_CHANGE_LABEL[changeType.value]) changeType.value = 'ALTER_KEY';
     store.reset();
-    store.addNodes(ov.nodes);
-    store.addLinks(ov.links);
-    overviewIds = { nodes: ov.nodes.map(n => n.id), links: ov.links.map(l => l.id) };
+    applyOverview(ov);
     showReport.value = false;
     toolResult.value = null;
     result.value = null;
@@ -746,6 +868,15 @@ async function loadDataset() {
     g.value = { byId: store.byId, abox: ov.abox, source: ov.source, name: ov.name, total: ov.total, truncated: ov.truncated, snapshot: ov.snapshot };
     sceneSig = ''; // setData 会同时清空场景中的分析状态
     showOverview();
+    // 业务阶段布局的节点位置是固定的，不需要等待展开
+    if (!pipeline.value) {
+      laying.value = true;
+      scene.onceSettled(() => {
+        if (my === loadSeq) laying.value = false;
+      });
+    }
+    // 加载期间用户改过上限：按新值再取一次
+    if (limitAtStart !== nodeLimit.value) reloadForLimit();
   } catch (e) {
     if (my === loadSeq) error.value = `数据加载失败：${e.message}`;
   } finally {
@@ -755,8 +886,13 @@ async function loadDataset() {
 
 function onKey(e) {
   const typing = ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName);
-  if ((e.key === 't' || e.key === 'T') && !typing && !e.metaKey && !e.ctrlKey && !e.altKey) {
+  const plain = !typing && !e.metaKey && !e.ctrlKey && !e.altKey;
+  if ((e.key === 't' || e.key === 'T') && plain) {
     toggleTheme();
+  } else if (plain && g.value && ['+', '=', '-', '0'].includes(e.key)) {
+    if (e.key === '0') zoomFit();
+    else if (e.key === '-') zoomOut();
+    else zoomIn();
   } else if (e.key === '/' && document.activeElement !== searchEl.value) {
     e.preventDefault();
     searchEl.value?.focus();
@@ -789,7 +925,7 @@ onMounted(() => {
     }
   });
   scene.setTheme(theme.value);
-  scene.setSemantic(semantic.value);
+  scene.setNodeStyle(nodeStyle.value);
   scene.setPipeline(pipeline.value);
   if (import.meta.env.DEV) window.__iaScene = scene;
   window.addEventListener('keydown', onKey);
@@ -915,6 +1051,12 @@ code { font: 11px ui-monospace, Menlo, monospace; color: #c4cbff; background: rg
 .ia-sug :deep(mark) { background: none; color: #ffd166; font-weight: 700; }
 .ia-top-right { display: flex; gap: 8px; align-items: center; }
 .ia-select { height: 36px; border-radius: 10px; border: 1px solid var(--line); background: var(--glass); color: var(--text); padding: 0 10px; backdrop-filter: blur(14px); outline: none; max-width: 260px; }
+.ia-num { width: 68px; flex: none; height: 28px; box-sizing: border-box; border-radius: 8px; border: 1px solid var(--line); background: rgba(0, 0, 0, 0.3); color: var(--text); padding: 0 6px; font-size: 12px; outline: none; }
+.ia-root.study .ia-num { background: #fff; }
+/* 视图缩放菜单：贴着右侧面板左缘、垂直居中，避开底部的传播链面板 */
+.ia-zoom { position: absolute; right: 388px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 4px; padding: 4px; border-radius: 12px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(14px); z-index: 4; }
+.ia-zoom button { width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: var(--text); font-size: 15px; cursor: pointer; }
+.ia-zoom button:hover { background: rgba(124, 140, 255, 0.22); }
 .ia-select.sm { height: 28px; flex: 1; min-width: 0; font-size: 12px; background: rgba(0, 0, 0, 0.3); }
 .ia-ghost-btn { display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 9px; border: 1px solid var(--line); background: rgba(124, 140, 255, 0.08); color: var(--text); font-size: 12px; text-decoration: none; white-space: nowrap; cursor: pointer; }
 .ia-ghost-btn:hover { background: rgba(124, 140, 255, 0.2); }
@@ -922,7 +1064,7 @@ code { font: 11px ui-monospace, Menlo, monospace; color: #c4cbff; background: rg
 .ia-ghost-btn.primary { background: linear-gradient(135deg, #5b6cff, #8b5cf6); border-color: transparent; }
 @media print {
   .ia-root { position: static; background: #fff; overflow: visible; }
-  .ia-stage, .ia-top, .ia-panel, .ia-legend, .ia-chain, .ia-loading { display: none !important; }
+  .ia-stage, .ia-top, .ia-panel, .ia-legend, .ia-chain, .ia-zoom, .ia-loading { display: none !important; }
 }
 
 /* 面板 */
@@ -1149,6 +1291,7 @@ code { font: 11px ui-monospace, Menlo, monospace; color: #c4cbff; background: rg
 .ia-keys { margin-top: 6px; color: #5d6896; font-size: 10.5px; }
 
 .ia-loading, .ia-error { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 12px 18px; border-radius: 12px; background: var(--glass); border: 1px solid var(--line); display: flex; gap: 10px; align-items: center; }
+.ia-loading { pointer-events: none; white-space: nowrap; } /* 展开过程中仍可拖拽、点击场景 */
 .ia-error { color: #ff8fab; }
 .ia-loading span { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--accent); border-top-color: transparent; animation: ia-spin 0.8s linear infinite; }
 @keyframes ia-spin { to { transform: rotate(360deg); } }
@@ -1162,6 +1305,7 @@ code { font: 11px ui-monospace, Menlo, monospace; color: #c4cbff; background: rg
   .ia-select { max-width: 160px; }
   .ia-panel { top: auto; left: 16px; right: 16px; width: auto; max-height: 50vh; overflow-y: auto; }
   .ia-panel .ia-grow { min-height: 200px; }
+  .ia-zoom { right: 16px; top: 30%; }
   .ia-chain { left: 16px; right: 16px; transform: none; max-width: none; bottom: calc(50vh + 26px); }
 }
 </style>

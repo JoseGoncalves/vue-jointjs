@@ -73,7 +73,7 @@ async function route(req, url) {
   const p = url.pathname.slice(PREFIX.length) || '/';
   let m;
   if (req.method === 'GET' && p === '/datasets') return service.datasets();
-  if (req.method === 'GET' && p === '/overview') return service.overview(need(q.dataset, 'dataset'));
+  if (req.method === 'GET' && p === '/overview') return service.overview(need(q.dataset, 'dataset'), q.budget ? { budget: +q.budget } : {});
   if (req.method === 'GET' && p === '/search') return service.search(need(q.dataset, 'dataset'), q);
   if (req.method === 'GET' && p === '/rank') return service.rank(need(q.dataset, 'dataset'), q);
   if (req.method === 'POST' && p === '/analyze') {

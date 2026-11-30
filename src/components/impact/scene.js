@@ -9,6 +9,8 @@ import { annotate, KIND_META, ACTION_META, OBJECT_META, computePipelineLayout, s
 
 export const HOP_MS = 650; // 每一跳点亮的间隔
 const RING_GAP = 70; // 同心布局中每一跳的半径
+const ZOOM_NEAR = 30; // 按钮缩放时相机到注视点的最近 / 最远距离
+const ZOOM_FAR = 6000;
 const BG = '#05070d';
 
 // ---------- 颜色 ----------
@@ -344,8 +346,10 @@ export function createImpactScene(container, handlers) {
   let raf = 0;
   let fittedOnce = false;
   let userInteracted = false;
+  let settleCb = null; // 等待"布局展开并完成首次取景"的一次性回调
   // 语义视图（原型）
-  let semantic = false;
+  let nodeStyle = 'sphere'; // 'sphere' 原始球形 | 'shape' 类型形状 | 'icon' 类型形状 + 图标
+  let semantic = false; // nodeStyle !== 'sphere'
   let pipeline = false;
   let pipelineInfo = null;
   let wfmLayouts = {};
@@ -382,10 +386,17 @@ export function createImpactScene(container, handlers) {
     .onNodeClick(n => handlers.onNodeClick?.(n))
     .onBackgroundClick(() => handlers.onBackgroundClick?.())
     .onEngineStop(() => {
+      let fitMs = 0;
       if (!fittedOnce) {
         fittedOnce = true;
-        if (pipeline) pipelineCamera(res ? n => res.hop.has(n.id) : null, 900);
-        else graph.zoomToFit(900, 40);
+        fitMs = 900;
+        if (pipeline) pipelineCamera(res ? n => res.hop.has(n.id) : null, fitMs);
+        else graph.zoomToFit(fitMs, 40);
+      }
+      if (settleCb) {
+        const cb = settleCb;
+        settleCb = null;
+        timers.push(setTimeout(cb, fitMs));
       }
     });
 
@@ -497,7 +508,7 @@ export function createImpactScene(container, handlers) {
     let icon = null;
     const main = sem.action ? ACTION_META[sem.action].icon : sem.kind === 'role' ? '👤' : sem.object ? OBJECT_META[sem.object].icon : null;
     const badge = sem.action && sem.object ? OBJECT_META[sem.object].icon : null;
-    if (main && sem.kind !== 'assoc') {
+    if (nodeStyle === 'icon' && main && sem.kind !== 'assoc') {
       icon = new THREE.Sprite(new THREE.SpriteMaterial({ map: iconTexture(main, badge), transparent: true, depthWrite: false, color: new THREE.Color(0.8, 0.8, 0.8) }));
       icon.raycast = () => {};
       group.add(icon);
@@ -547,7 +558,7 @@ export function createImpactScene(container, handlers) {
     group.add(halo);
     const sem = annotate(n);
     let icon = null;
-    if (sem.object) {
+    if (nodeStyle === 'icon' && sem.object) {
       icon = new THREE.Sprite(new THREE.SpriteMaterial({ map: iconTexture(OBJECT_META[sem.object].icon), transparent: true, depthWrite: false, color: new THREE.Color(0.8, 0.8, 0.8) }));
       icon.raycast = () => {};
       group.add(icon);
@@ -1265,6 +1276,13 @@ export function createImpactScene(container, handlers) {
     controls.target.copy(center);
   }
 
+  // 手动操作视图后：停止自动旋转，也不再让布局稳定时的首次自动取景覆盖用户的选择
+  function takeOverCamera() {
+    userInteracted = true;
+    fittedOnce = true;
+    controls.autoRotate = false;
+  }
+
   let panelInset = 0;
   function applyViewOffset() {
     const w = container.clientWidth, h = container.clientHeight;
@@ -1300,6 +1318,10 @@ export function createImpactScene(container, handlers) {
         applyLayout();
         pipelineCamera();
       }
+    },
+    /** 下一次力导向布局停止、且取景动画结束后调用 cb（只调用一次；后注册的覆盖先前的） */
+    onceSettled(cb) {
+      settleCb = cb;
     },
     /** 查看模式：'show' 演示（深色、辉光、动效）| 'study' 研读（浅色、无辉光与流动粒子、不自动旋转） */
     setTheme(name) {
@@ -1353,10 +1375,11 @@ export function createImpactScene(container, handlers) {
         tasks
       };
     },
-    /** 语义形状：按类型区分形状，加动作/对象图标；ERM 实体画成表格板 */
-    setSemantic(on) {
-      if (semantic === on) return;
-      semantic = on;
+    /** 节点样式：'sphere' 原始球形 | 'shape' 按类型区分形状（ERM 实体画成表格板）| 'icon' 再加动作/对象图标 */
+    setNodeStyle(style) {
+      if (nodeStyle === style) return;
+      nodeStyle = style;
+      semantic = style !== 'sphere';
       if (!g) return;
       rebuildObjects();
       if (pipeline) applyLayout();
@@ -1442,6 +1465,22 @@ export function createImpactScene(container, handlers) {
       refreshLinks();
       scheduleReveal();
     },
+    /** 按钮缩放：沿当前视线移动相机；factor < 1 拉近，> 1 推远。保留观察角度和注视点 */
+    zoomBy(factor) {
+      takeOverCamera();
+      const target = controls.target.clone();
+      const offset = camera.position.clone().sub(target);
+      const dist = Math.min(ZOOM_FAR, Math.max(ZOOM_NEAR, offset.length() * factor));
+      const pos = target.clone().add(offset.setLength(dist));
+      graph.cameraPosition({ x: pos.x, y: pos.y, z: pos.z }, { x: target.x, y: target.y, z: target.z }, 250);
+    },
+    /** 适应窗口：分析中框住影响范围，否则框住场景内全部节点 */
+    zoomFit() {
+      takeOverCamera();
+      const filter = res ? n => res.hop.has(n.id) : null;
+      if (pipeline) pipelineCamera(filter, 600);
+      else graph.zoomToFit(600, 60, filter || (() => true));
+    },
     fitAffected(delay = 0) {
       setTimeout(() => {
         if (!res) return;
@@ -1452,10 +1491,10 @@ export function createImpactScene(container, handlers) {
     flyTo(id) {
       const n = g.byId.get(id);
       if (!n || n.x === undefined) return;
-      const d = 160;
-      const len = Math.hypot(n.x, n.y, n.z) || 1;
-      const r = 1 + d / len;
-      graph.cameraPosition({ x: n.x * r, y: n.y * r, z: n.z * r + (len < 1 ? d : 0) }, n, 1200);
+      takeOverCamera();
+      // 保持当前观察方向，把注视点移到该节点上（节点位于原点时也成立）
+      const dir = camera.position.clone().sub(controls.target).setLength(160);
+      graph.cameraPosition({ x: n.x + dir.x, y: n.y + dir.y, z: n.z + dir.z }, { x: n.x, y: n.y, z: n.z }, 1200);
     },
     resize() {
       const w = container.clientWidth, h = container.clientHeight;

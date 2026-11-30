@@ -2,7 +2,7 @@
  * 数据提供者（设计文档 09 §6）。界面只依赖下面这组异步方法：
  *
  *   datasets()                                   → { api, datasets }
- *   overview(dataset)                            → 09 §3.1
+ *   overview(dataset, { budget })                → 09 §3.1
  *   search(dataset, { q, type, limit })          → 09 §3.2
  *   rank(dataset, { changeType, cascade, epsilon, candidates })
  *   analyze(dataset, request)                    → 09 §3.3
@@ -56,7 +56,7 @@ export function createRemoteProvider({ base = API_BASE } = {}) {
   return {
     kind: 'remote',
     datasets: () => call('GET', '/datasets'),
-    overview: dataset => call('GET', '/overview', { query: { dataset } }),
+    overview: (dataset, o = {}) => call('GET', '/overview', { query: { dataset, ...o } }),
     search: (dataset, o = {}) => call('GET', '/search', { query: { dataset, ...o } }),
     rank: (dataset, o = {}) => call('GET', '/rank', { query: { dataset, ...o } }),
     analyze: (dataset, request) => call('POST', '/analyze', { body: { dataset, ...request } }),
