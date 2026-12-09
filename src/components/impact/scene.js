@@ -478,6 +478,17 @@ export function createImpactScene(container, handlers) {
   }
 
   function buildNodeObject(n) {
+    const group = buildNodeGroup(n);
+    // 移除父级 Group 不会触发子标签的 removed 事件，需在节点卸载时清理其 DOM。
+    group.addEventListener('removed', () => {
+      group.traverse(o => {
+        if (o.isCSS2DObject) o.element.remove();
+      });
+    });
+    return group;
+  }
+
+  function buildNodeGroup(n) {
     // 流程看板属于"按业务阶段"布局，不依赖形状开关：只要布局是流水线、且有版式就展开
     if (pipeline && wfmLayouts[n.id] && annotate(n).kind === 'view') return buildBoardObject(n, wfmLayouts[n.id]);
     if (semantic) {
@@ -848,15 +859,7 @@ export function createImpactScene(container, handlers) {
     }
   }
 
-  // 移除节点对象里的 CSS2D 标签元素。three.js 只在标签对象本身被移除时清理它的 DOM，
-  // 父级 Group 被替换时不会，旧标签会停在原位、越积越多
-  function disposeLabels(n) {
-    n.__threeObj?.traverse(o => {
-      if (o.isCSS2DObject) o.element.remove();
-    });
-  }
   function rebuildObjects() {
-    if (g) for (const n of g.nodes) disposeLabels(n);
     graph.nodeThreeObject(n => buildNodeObject(n));
   }
 
@@ -1295,11 +1298,6 @@ export function createImpactScene(container, handlers) {
     // 仅开发调试用：逐项开关以定位性能瓶颈
     _debug: { graph, bloom, labelRenderer, nodes: () => g?.nodes || [] },
     setData(graphModel) {
-      // 离开场景的节点：先清掉它们的标签元素（见 disposeLabels）
-      if (g) {
-        const keep = new Set(graphModel.nodes.map(n => n.id));
-        for (const n of g.nodes) if (!keep.has(n.id)) disposeLabels(n);
-      }
       g = graphModel;
       res = null;
       full = null;

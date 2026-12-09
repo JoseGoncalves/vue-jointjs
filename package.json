@@ -20,7 +20,7 @@
     "3d-force-graph": "^1.73.3",
     "@joint/core": "^4.2.4",
     "@tweenjs/tween.js": "^25.0.0",
-    "three": "^0.168.0",
+    "three": "^0.187.0",
     "three-spritetext": "^1.8.2",
     "vue": "^3.5.32",
     "vue-router": "^4.4.5"
